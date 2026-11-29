@@ -1,6 +1,64 @@
 {
  "items": [
   {
+   "id": "b441cfb6a630",
+   "title": "【井上絢登】「宇宙～！」大絶叫から１年、DeNA戦力外 トライアウト経て再起期す",
+   "url": "https://www.nikkansports.com/premium/baseball/news/202611270000620.html",
+   "source": "日刊スポーツ",
+   "sourceUrl": "",
+   "date": "2026-11-29T00:00:00.000Z",
+   "firstSeen": "2026-11-29T02:10:23.860Z",
+   "topics": [
+    "baystars"
+   ],
+   "players": [],
+   "official": false
+  },
+  {
+   "id": "d3d9f6ed5ed4",
+   "title": "【大学野球】立大の新主将に強肩強打の小林隼翔選手、来秋ドラフト候補の遊撃手が10年ぶりV宣言",
+   "url": "https://www.draft-kaigi.jp/university/univ-draftnews/90790/",
+   "source": "ドラフト会議ホームページ",
+   "sourceUrl": "https://www.draft-kaigi.jp",
+   "date": "2026-11-28T22:08:49.000Z",
+   "firstSeen": "2026-11-29T02:10:23.860Z",
+   "topics": [
+    "draft"
+   ],
+   "players": [
+    "小林隼翔"
+   ],
+   "official": false
+  },
+  {
+   "id": "fd5bdd076ff8",
+   "title": "ソフトバンク ＦＡ森下暢仁を獲得 山川穂高以来３年ぶりＦＡ補強 巨人、ＤｅＮＡなどとの争奪戦制する 近日中に正式発表",
+   "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1XdW1Gcm9hU01zQnUxYjRWV09ZdkVtUk1wcTh3NXJOREt0ZllvMkl4aElUdHdhMG9NYTVxVllXaW9nN3B5YzlmU2o4X2RfUjlYd2JabUhQSjVSODVKeWFMazFZTExJTzZMMDZBZA?oc=5",
+   "source": "デイリースポーツ",
+   "sourceUrl": "https://www.daily.co.jp",
+   "date": "2026-11-28T22:00:00.000Z",
+   "firstSeen": "2026-11-29T02:10:23.860Z",
+   "topics": [
+    "baystars"
+   ],
+   "players": [],
+   "official": false
+  },
+  {
+   "id": "703373946e3b",
+   "title": "DeNA・小田康一郎、今オフは単身で〝無休トレ〟「基本的に休みを作るつもりはない。とくに1月は野球漬け」",
+   "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQMVMwZWc5aHRLU1VCSVo1NmdUcDVPblVBTExVYkEzb0ZTd0FDSTU5RDh3NVAzaUFjcXZmMkhaSWNkT0VKcWNTblZZYUE5dl9MYUNLS1E5U2tqazMzV3BaSUJwdzl6MjRzakcyQXVkbjB2VWptdUQ5MDVfQnVpQnIxdFRld2plU1JrTzZNMGNMSTRnaHI1Uk9nVtIBigFBVV95cUxQYklqX0h1WXJXdldVSnhvYVE0TkJqU01ucWdDeDhqbjd3c05xRUhhVEE0WHZBWVBWcWRzLXctZ1l4TTlDOGREZW0yM1k0V1N6MUM4WFpMdGRxNUtJRzcxR2hvQ1RFTk9rZG5nRFczSVZxY3g5NEFpZW5wSkxWTWVYUTlTaDRhelQ3TkE?oc=5",
+   "source": "サンスポ",
+   "sourceUrl": "https://www.sanspo.com",
+   "date": "2026-11-28T20:00:00.000Z",
+   "firstSeen": "2026-11-29T02:10:23.860Z",
+   "topics": [
+    "baystars"
+   ],
+   "players": [],
+   "official": false
+  },
+  {
    "id": "87fc456983eb",
    "title": "チームによっては主力級！？ DeNAの現役ドラフト注目選手【3】プロ2年目でも獲得できる！？DeNAの“超有望株”",
    "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5wTDN3X1kyY1Z0NG1YelN2V0FlRWttWmVuRlYteGh5NlFkT0tTZXg4UEE4YkwzUXVGWjJyWEx0VjJTOThnTkQ4aEZfSkduQ1FfWDI5c3R2ODZ2Z1dPbkxYdmEwZ2RuenBWbTFWT0ZUV1Y1ZUpVQ081V3ZETVp5TTQ?oc=5",
@@ -8,6 +66,20 @@
    "sourceUrl": "https://news.yahoo.co.jp",
    "date": "2026-11-28T12:01:58.000Z",
    "firstSeen": "2026-11-28T13:07:24.056Z",
+   "topics": [
+    "baystars"
+   ],
+   "players": [],
+   "official": false
+  },
+  {
+   "id": "e715b9834a8d",
+   "title": "「始めたそうです」ソフトバンク・山本祐大からも“お知らせ” DeNA・佐野恵太がインスタグラムを開設",
+   "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBLSDRfaEhLcGluaTNZX3hnb0dWbnVzNjFwRVlkYWstMl9MSU1CRkgtRTBwYWI1U21UQjhqcGRDRnhoMzRQTWtPYXFtZ0JvcEsyWVVwNUltekt3OW1YYV9fRk8zdXJwNC1nVVV2V0FpdFJ6ekFHVEhsQ0xHcw?oc=5",
+   "source": "日テレNEWS NNN",
+   "sourceUrl": "https://news.ntv.co.jp",
+   "date": "2026-11-28T11:54:00.000Z",
+   "firstSeen": "2026-11-29T02:10:23.860Z",
    "topics": [
     "baystars"
    ],
@@ -44,6 +116,34 @@
    "players": [
     "小林隼翔"
    ],
+   "official": false
+  },
+  {
+   "id": "6047d48011c2",
+   "title": "ＤｅＮＡ、秦野でポケモン連携イベント 小学生以下対象、１２月１２日開催 ベイスターズ情報",
+   "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5uczZmQllWd3dDaHpWWG55SG5NYmVkdGJiZ0xudHVVT3RqX1hwN1BRZEl1S1JXRWU1N2tXVUdsbVNoUzgzVHZKWTlmS2swdThGdmRtaXJLSmZSQlpVUWtjN1puY0lmdVNrcHpCTXF4dmFGUDdLYVQ3aQ?oc=5",
+   "source": "カナロコ",
+   "sourceUrl": "https://www.kanaloco.jp",
+   "date": "2026-11-28T09:50:00.000Z",
+   "firstSeen": "2026-11-29T02:10:23.860Z",
+   "topics": [
+    "baystars"
+   ],
+   "players": [],
+   "official": false
+  },
+  {
+   "id": "40f7e3dbec31",
+   "title": "DeNA・入江大生がウィンターリーグで150キロ超を連発 最速157キロにも「そのくらいは出ます」",
+   "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1FaldZUElva2tCY1Z5Q1c3dkJUV0xQNllrVzJQbHh3UFRSUTBpVHM1alNnX2Qzclp3d2FLR0lMd3I4RTNYekNwQlF0OUZVbV8xQzlLU0MxQ0cwUQ?oc=5",
+   "source": "AERA DIGITAL",
+   "sourceUrl": "https://dot.asahi.com",
+   "date": "2026-11-28T08:30:00.000Z",
+   "firstSeen": "2026-11-29T02:10:23.860Z",
+   "topics": [
+    "baystars"
+   ],
+   "players": [],
    "official": false
   },
   {
@@ -93,6 +193,34 @@
    "players": [
     "小林隼翔"
    ],
+   "official": false
+  },
+  {
+   "id": "b8de7cbf4fd3",
+   "title": "DeNA宮城滝太 増額2900万円で更改＜プロ野球＞",
+   "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE54cjBzRWdyRHpGM0VvU3BXZ0FjT2dmRXR3YUN5b2I1bkV5QkdaN0tKVGdfNmwya0xGdmhRS3U5b01XOWJCclpaeV9Ybmt1ejhVN1FGVDBBUHZralk4V2c?oc=5",
+   "source": "琉球新報デジタル",
+   "sourceUrl": "https://ryukyushimpo.jp",
+   "date": "2026-11-28T05:50:32.000Z",
+   "firstSeen": "2026-11-29T02:10:23.860Z",
+   "topics": [
+    "baystars"
+   ],
+   "players": [],
+   "official": false
+  },
+  {
+   "id": "f0f3964ad4ae",
+   "title": "＜画像1 / 11＞横浜DeNAベイスターズの18年度新人選手に注目",
+   "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTFAtRjIydVBGRFZTMDlnLV9ZVVhNRFkzcFRtQV9DRkxmUm1naVdZSHZ4Uk5pYk9qcmdWY1NVc1UtaTQydks5dWpBa0g1Y2gtc1BWVlVQUVNkdUpIeUtBYUV2ZXh5ejlvWENZZVd1TnRaZHB4SzJzTHItbTVZdw?oc=5",
+   "source": "ウォーカープラス",
+   "sourceUrl": "https://www.walkerplus.com",
+   "date": "2026-11-28T04:47:32.000Z",
+   "firstSeen": "2026-11-29T02:10:23.860Z",
+   "topics": [
+    "baystars"
+   ],
+   "players": [],
    "official": false
   },
   {
@@ -168,6 +296,20 @@
    "official": false
   },
   {
+   "id": "2458e51cc71e",
+   "title": "「当選させていただいて…」DeNA・度会隆輝のまさかの言葉に選手らも笑顔【表彰式ウイークのワンシーン】",
+   "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1tOWxxbnlGRTd3aUNTM0pVTGFtcmk5RzdlUDFPamI3b0tfcVVkSFk0eTFHbFI1MXNOc1BIMzZJOW12aG9GNkFyWXRFOVN3V09lQnZCXzJRZUx0Q2VpN0N5VDJqX1hZS3pfYjdVSXJvYmJGeDAyUXZYc3FYWQ?oc=5",
+   "source": "日テレNEWS NNN",
+   "sourceUrl": "https://news.ntv.co.jp",
+   "date": "2026-11-28T01:00:00.000Z",
+   "firstSeen": "2026-11-29T02:10:23.860Z",
+   "topics": [
+    "baystars"
+   ],
+   "players": [],
+   "official": false
+  },
+  {
    "id": "02c0f2802a35",
    "title": "DeNA、ポケモンと連携し「ポケモン野球チャレンジ『めざせ!どまんなかストライク!』」を実施",
    "url": "https://baseballking.jp/ns/713860/",
@@ -238,6 +380,20 @@
    "official": false
   },
   {
+   "id": "a97f3977520f",
+   "title": "DeNA・勝又温史の奇跡 投手で入団も3年で〝戦力外〟→打者転向5年目のブレーク 年俸3倍UPの1900万円に",
+   "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNUzVwRkx0eGJvZWl5ZUNnV3dWZW14T3l6NXZCZlI5eVFFQTcwYUpKbWU2SUdzV0RyUzlPTks0QzM0S0JfMklESnlwTUJuSThvcVRCUXp4ZVRLUUZselgwZUZUQWxNTFh1ME8xSnI1LTU1QTZlWUFENjU3X0JvcHFZUExJWUF2UFE4UGlmZ2pkZjM3bUdrSGVSZtIBigFBVV95cUxOUURPM08xaURTMzBOQWhDbl9QOXJTSjVXWmxvcm16ZFhJQWFFejNSbWNMTjYtcUQzMF84dGNLbnhyRVVOMVVSM0E0RXpkcV9pY21zWlpoZFN0NWRBRXdSSi0xYmlNbkRlYV9TRDQtTmpHa2RDdmVuQ0U3aVBuUmY1Zkl2T0YzY0lDNkE?oc=5",
+   "source": "サンスポ",
+   "sourceUrl": "https://www.sanspo.com",
+   "date": "2026-11-27T20:00:01.000Z",
+   "firstSeen": "2026-11-29T02:10:23.860Z",
+   "topics": [
+    "baystars"
+   ],
+   "players": [],
+   "official": false
+  },
+  {
    "id": "35a7aed108aa",
    "title": "ＤｅＮＡ勝又、３倍の１９００万円 深沢は７００万円増 宮城４００万円増 契約更改",
    "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBnSVlVZnI2eFZ2b3ZxdVV1TW1lVEFKazdDakROV01semhvaG1ZRF9xMXlUbS1SSGlhNkxOSE9TRlBNcERJYmR1MGxybk9ZRXg3MUdVMTBraFFPLWN1YkdFRjI1QjY2a3dLUUxFZ2RoYkh3MGNMVVJNdg?oc=5",
@@ -245,6 +401,34 @@
    "sourceUrl": "https://www.kanaloco.jp",
    "date": "2026-11-27T13:50:00.000Z",
    "firstSeen": "2026-11-27T22:01:39.078Z",
+   "topics": [
+    "baystars"
+   ],
+   "players": [],
+   "official": false
+  },
+  {
+   "id": "b2118c1a67e8",
+   "title": "中日・細川成也、DeNA公式YouTubeチャンネルに登場【動画】",
+   "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE95MEJmMkJNazE4SlpSTkk4T3JSTDJNV09RakR2NjhNVjRyM1BEVzdhcGltUTU5T2tUd2x1Z2NyeHRudF9QcVZlcFFYN3dlLVEwY0puWjd5eFhyUQ?oc=5",
+   "source": "ドラ要素＠のもとけ",
+   "sourceUrl": "https://dnomotoke.com",
+   "date": "2026-11-27T13:45:00.000Z",
+   "firstSeen": "2026-11-29T02:10:23.860Z",
+   "topics": [
+    "baystars"
+   ],
+   "players": [],
+   "official": false
+  },
+  {
+   "id": "e6c0146ec861",
+   "title": "DeNA・宗佑磨、加入で競争激化の予感 佐伯氏「宮﨑選手に火がつけばこれはこれで面白い」",
+   "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFAwcmdzMzQzajg0Y3ZhZEoyajhfbGxObUkxQlc3WV9sejhLTVNOYkRqcXd0R3ZMZE5vRS1kN2ZnSHF1RU9ZeUtlWXJGZkFHS2JKTG9sV3VFZkNNWFdP?oc=5",
+   "source": "マイナビニュース",
+   "sourceUrl": "https://news.mynavi.jp",
+   "date": "2026-11-27T13:20:00.000Z",
+   "firstSeen": "2026-11-29T02:10:23.860Z",
    "topics": [
     "baystars"
    ],
@@ -336,6 +520,20 @@
    "official": false
   },
   {
+   "id": "7596768a0d38",
+   "title": "プロ野球:DeNA・森原康平、現状維持1億円で更改 右肘手術し登板なし",
+   "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9CU2NEX2hmdGJfeklOaEVrTnpoS240eTZYTkFVckxEV29qUDQySFZzQ1JrR3RlcjJXajRKa0F5MmFjVjd6c3Bpd2JtT29Tejg0NEV0cG9UcGdJNC04OC1fN19wWU92RVdkVkZPcg?oc=5",
+   "source": "日本経済新聞",
+   "sourceUrl": "https://www.nikkei.com",
+   "date": "2026-11-27T10:18:17.000Z",
+   "firstSeen": "2026-11-29T02:10:23.860Z",
+   "topics": [
+    "baystars"
+   ],
+   "players": [],
+   "official": false
+  },
+  {
    "id": "7c9eb1e2e725",
    "title": "12/1(火)石田裕太郎選手がTHE LIVEに登場！",
    "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBJaFpQZkpkUHVCbUF6Xzg1azAwT2NxVnRrZWsyYTFGN2JfcnM2b3FwdWh0WUcyaEFJRFEycmdrY2pxc2JJckkxMkRWcnd3UDAtWFZqSDR6TzVscUVLc0FHbw?oc=5",
@@ -371,6 +569,20 @@
    "sourceUrl": "https://topics.smt.docomo.ne.jp",
    "date": "2026-11-27T06:30:00.000Z",
    "firstSeen": "2026-11-27T12:34:19.465Z",
+   "topics": [
+    "baystars"
+   ],
+   "players": [],
+   "official": false
+  },
+  {
+   "id": "1ca1ec3107ef",
+   "title": "防御率15.00でクビ→4年後にMLB球団の中枢へ 元DeNA助っ人が「瞬く間に台頭」",
+   "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9ZOVNVZ004S0NsZ1R1MlFRaDR4RXE2MW1HWW50Rm45alpFNXFxeEJ2QWRvUFlJTHRhV2s4NzViNXFXZ0FpZVdDQ3BmQTBHcWtDNWZLdFNVam0?oc=5",
+   "source": "Full-Count",
+   "sourceUrl": "https://full-count.jp",
+   "date": "2026-11-27T05:55:42.000Z",
+   "firstSeen": "2026-11-29T02:10:23.860Z",
    "topics": [
     "baystars"
    ],
@@ -483,6 +695,34 @@
    "sourceUrl": "https://news.yahoo.co.jp",
    "date": "2026-11-27T03:04:30.000Z",
    "firstSeen": "2026-11-27T12:34:19.465Z",
+   "topics": [
+    "baystars"
+   ],
+   "players": [],
+   "official": false
+  },
+  {
+   "id": "69c35a05c06c",
+   "title": "DeNAはいかにして ベイスターズを“横浜市民の象徴”に蘇らせたのか？",
+   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5iQVJVRmFwcmFfMWRTQ1BIeFQ3ckxpT2EzQ2dOT1huUmJsRE9vQmlUU0xqTUgwV2M0R0xVNjJCV3pvMTlQbWVXSUE3NDZJLVUweEljUnpESlV4YTdCdnNZT2p3Rk9Kb1BBc3R4Q0RFdUMwVTFFNWU4VnVRRXlTeGc?oc=5",
+   "source": "THE21オンライン",
+   "sourceUrl": "https://news.yahoo.co.jp",
+   "date": "2026-11-27T03:03:49.000Z",
+   "firstSeen": "2026-11-29T02:10:23.860Z",
+   "topics": [
+    "baystars"
+   ],
+   "players": [],
+   "official": false
+  },
+  {
+   "id": "46620ecb4282",
+   "title": "DeNA・宮城滝太は400万円増の2900万円 今季終盤は先発調整も来季は未定「求められたところで結果を出したい」",
+   "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFA3MkpocE1aMmRCa0g1b0xDYU0xRGdLOEIzc3pNWWowcG9XUW50YWozYVdYWVFoZENMYVBxQ2o2RmtvZmxBdHpUMlFYR1BkT1hfeGFueHhVcTlqcTV3RVNWQ3JrZHc3S1NsOHp4YXRna1BGY0l1bkHSAYoBQVVfeXFMTldNZGR3Szg0S3haQUpWV0YwYWR5M0ZnT3oyWWMwNGY1elplT2JUVnNwYzVqV01sQ05IR01KU01kRmRkVU5yelBNQVU4dEtjZmU5dDFQaWpEZ1BQSEZDT2x2UFczc2xvNVRpN28tZlY5NGU1Mm5OSklwU1MzWnV5MnJ0aGpuS1FIaTN3?oc=5",
+   "source": "サンスポ",
+   "sourceUrl": "https://www.sanspo.com",
+   "date": "2026-11-27T03:01:14.000Z",
+   "firstSeen": "2026-11-29T02:10:23.860Z",
    "topics": [
     "baystars"
    ],
@@ -1051,6 +1291,20 @@
    "sourceUrl": "https://news.yahoo.co.jp",
    "date": "2026-11-26T03:22:28.000Z",
    "firstSeen": "2026-11-26T09:36:35.053Z",
+   "topics": [
+    "baystars"
+   ],
+   "players": [],
+   "official": false
+  },
+  {
+   "id": "9bfb5a356c73",
+   "title": "「二度とやりたくない」DeNA成瀬脩人が胸に刻むミス 2軍落ちで“変えたコト”…日本S進出貢献の裏にあった意識改革",
+   "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9rNzJFOWp2dnJYMUZDQUE5Wk9Uc1FUNlRPZlFkTWk1QWI0Yzdvank5SFlKYW55WDBkNUgwLS10QWpjbFFzNzNDeTgxN1Q1emVMTU5YRzhHVkY?oc=5",
+   "source": "Full-Count",
+   "sourceUrl": "https://full-count.jp",
+   "date": "2026-11-26T03:09:42.000Z",
+   "firstSeen": "2026-11-29T02:10:23.860Z",
    "topics": [
     "baystars"
    ],
@@ -5591,6 +5845,20 @@
    "official": false
   },
   {
+   "id": "bcfb4f3f519c",
+   "title": "DeNAがFA行使の宗佑磨獲得を正式発表！楽天、ヤクルトに並び今オフ3人目の補強に【11月21日までの去就・戦力外・引退状況】",
+   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1ZNlVWckJyTHlRTGFDZWs0UTU5eHJpUFNuR3RCVEVYTHZxejg4WGg4YTBKQjhnMkg2ZzNVRG5nSm9xTXhKd0oxUWxaQ1F3RWM5Z2NnejFOdkhaSE9vb1IzeUZ1aHZreWF4NDI4Wmd1b2FoLXZrS1ZFZmk4cXU5dEE?oc=5",
+   "source": "高校野球ドットコム",
+   "sourceUrl": "https://news.yahoo.co.jp",
+   "date": "2026-11-21T22:22:50.000Z",
+   "firstSeen": "2026-11-29T02:10:23.860Z",
+   "topics": [
+    "baystars"
+   ],
+   "players": [],
+   "official": false
+  },
+  {
    "id": "4465e36669d7",
    "title": "【高校野球】最速155キロ右腕・北海の森健成投手が5回4失点で4強逃す、将来「160キロは投げたい」来年ドラフト目玉",
    "url": "https://www.draft-kaigi.jp/highschool/high-draftnews/90643/",
@@ -9286,6 +9554,20 @@
    "sourceUrl": "https://news.yahoo.co.jp",
    "date": "2026-11-18T08:00:00.000Z",
    "firstSeen": "2026-11-27T12:34:19.465Z",
+   "topics": [
+    "baystars"
+   ],
+   "players": [],
+   "official": false
+  },
+  {
+   "id": "c605c09b657c",
+   "title": "ハヤテ新監督に元DeNA・倉本寿彦が就任 選手兼任（写真・画像 1/1）",
+   "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNQnotWUVQdUVRbUhrSThPWmhmeFFpeTcxR1QyWkkwUUVUNDlna1k5bjl3LUpockZhUzh3LTE3VG44RnU4b25LTElaOVI0X0xJalJTMmtkLWZGOGpXakNJckRrS0xoTlhnNy1TNkhJN0F5ZUpnaEU3bzhYdkxuRHFncTR1OVpUSTNKcGR3LXd0c1FIcGZVM0hMNFNEeXFwamVaTFE?oc=5",
+   "source": "サンスポ",
+   "sourceUrl": "https://www.sanspo.com",
+   "date": "2026-11-18T08:00:00.000Z",
+   "firstSeen": "2026-11-29T02:10:23.860Z",
    "topics": [
     "baystars"
    ],
@@ -21266,295 +21548,6 @@
    "sourceUrl": "https://news.yahoo.co.jp",
    "date": "2026-10-26T07:00:00.000Z",
    "firstSeen": "2026-11-20T03:24:44.905Z",
-   "topics": [
-    "baystars"
-   ],
-   "players": [],
-   "official": false
-  },
-  {
-   "id": "9803fe04b8dc",
-   "title": "B-SIDE HOLIDAYS YOKOHAMA DeNA BAYSTARS 2026",
-   "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE4ybHJKMm5fOU13UEd3Z1ZHRFdnTldiZEJfYjR6c242bnFGSzdLVjE4NkhlLWhwYnV1eXlkQk5LODRrUE9tSXhrWUo4b094ZmpVR190OXU5V2tSQUpzRjd6SGpWMlI5VGlLeXB3?oc=5",
-   "source": "横浜DeNAベイスターズ",
-   "sourceUrl": "https://www.baystars.co.jp",
-   "date": "2026-10-26T06:20:52.000Z",
-   "firstSeen": "2026-10-31T20:43:45.395Z",
-   "topics": [
-    "baystars"
-   ],
-   "players": [],
-   "official": true
-  },
-  {
-   "id": "2f15ec81385e",
-   "title": "【ドラフト会議】DeNA・相川監督 大商大・星野をドラ1指名の決め手「1年間投げられるタフさがある」",
-   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1EY0Y3aDBSYzlwZ0JBdnpZTHdZc1ZNTS02Z18zY3RYbVRQWWFMcnI0Ymx3NVlBRVRpRENra3B4bG1uSVg0YkROR3QyRGhDdHktODRmX0xhVndra052aC1jZFAxZU40a3ZVbTZ0OXJPNzROVEJyTnlxc0JCd25WTms?oc=5",
-   "source": "スポニチアネックス",
-   "sourceUrl": "https://news.yahoo.co.jp",
-   "date": "2026-10-26T05:30:00.000Z",
-   "firstSeen": "2026-10-31T20:43:45.395Z",
-   "topics": [
-    "baystars"
-   ],
-   "players": [],
-   "official": false
-  },
-  {
-   "id": "9e5c31609521",
-   "title": "『B-SIDE HOLIDAYS 2026 YOKOHAMA DeNA BAYSTARS Supported by 横濱ハーバー』THE LIVE Supported by 大和地所スペシャルコンテンツ第1弾を発表！",
-   "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBoYWxGZmlVMi1JR1Ixc1p4UTg0UHZEQ1lUUlI3bm5KdWFQeHJzWmpxOFRCRlZrRm9Xd2c2TjlNRTZLQUd1QXJ1RDJaUG9ydnQtZTRjTE5JdmR5RmRrZVM0?oc=5",
-   "source": "横浜DeNAベイスターズ",
-   "sourceUrl": "https://sp.baystars.co.jp",
-   "date": "2026-10-26T03:02:41.000Z",
-   "firstSeen": "2026-10-31T20:43:45.395Z",
-   "topics": [
-    "baystars"
-   ],
-   "players": [],
-   "official": true
-  },
-  {
-   "id": "6939a5d256ba",
-   "title": "セ・リーグ、今オフに衝撃の戦力外となった選手（5）DeNAでまさかの“非情宣告”を受けたのは…？",
-   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1ia0JJUVlvbVJBZGNNS2p4OU9lY21ldmFXNGdYMThoWkhnSmdYRUtXLUFrN0pMcHhjV0FJb1IxSzBjaFRFekRrdWdtLVlLbUlRc09KYlVDWjNrVnJOZVU5NUF3dXhSWnltTzJWRndsVG84TTNvbDJ4cElNdWFnaHc?oc=5",
-   "source": "ベースボールチャンネル",
-   "sourceUrl": "https://news.yahoo.co.jp",
-   "date": "2026-10-26T02:51:32.000Z",
-   "firstSeen": "2026-10-31T20:43:45.395Z",
-   "topics": [
-    "baystars"
-   ],
-   "players": [],
-   "official": false
-  },
-  {
-   "id": "bc302cf2de48",
-   "title": "織田から引き継いだ横浜の｢1」小林鉄三郎投手 秋季関東高校野球",
-   "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1GNmx0ajRYNVdDeUxIb0NyVTBLYlhKb0FsaVlybnNLcHhLbmk1Y2s3QmRqeUZVTWZqaEIybGYyN0V5ZWRScFFVYkk3dkNmcUE2b25mS21aaWtDVDg2bnlkMXFZUUlsTWs?oc=5",
-   "source": "朝日新聞",
-   "sourceUrl": "https://www.asahi.com",
-   "date": "2026-10-25T23:00:00.000Z",
-   "firstSeen": "2026-10-31T20:43:45.395Z",
-   "topics": [
-    "draft"
-   ],
-   "players": [
-    "小林鉄三郎"
-   ],
-   "official": false
-  },
-  {
-   "id": "969851801a97",
-   "title": "【高校野球】152キロ右腕・横浜高の福井那留投手が6回1安打無失点、小林鉄三郎投手との完封リレーで2年ぶり決勝進出",
-   "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE03Y2lmeC02c3pGczJUMWNSTFdlT25ocVdRSTVQVGJMemZsQ2p0QUdhSTdzdUx0TFNydzV4Z3l1Y09PUW9UWTI0NnZWY1NmQU5iWk9sOGxGYmVROUlRXzM5YkEwS0l6OHRCaFdN?oc=5",
-   "source": "ドラフト会議ホームページ Draft home page",
-   "sourceUrl": "https://www.draft-kaigi.jp",
-   "date": "2026-10-25T22:01:09.000Z",
-   "firstSeen": "2026-10-31T20:43:45.395Z",
-   "topics": [
-    "draft"
-   ],
-   "players": [
-    "小林鉄三郎",
-    "福井那留"
-   ],
-   "official": false
-  },
-  {
-   "id": "e3f9275a50fe",
-   "title": "「僕が責任を負うところ」DeNA・相川監督、連夜の延長負けも選手かばう「力を出してくれている」【日本シリーズ】",
-   "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE10SXY5Ui1LVlM5TTJlbzExMWNZVGxCT09kdkQ4RlZRcGktdU1Sem1PTU9xVFVxLWVjWVZhZXBzOU02ajlFVTNSdk1oWEJyTXo1ZlBncg?oc=5",
-   "source": "ベースボールチャンネル",
-   "sourceUrl": "https://www.baseballchannel.jp",
-   "date": "2026-10-25T22:00:58.000Z",
-   "firstSeen": "2026-10-31T20:43:45.395Z",
-   "topics": [
-    "baystars"
-   ],
-   "players": [],
-   "official": false
-  },
-  {
-   "id": "c88724a62b4b",
-   "title": "絶好機生かせず連敗、DeNAの采配に不満噴出「ありえなさすぎ」…“最強打者”の目前「意味わからん」",
-   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5TZmV5MUlfWFhfRnFRMzloZXQ0WUdva2VfVG5vd25aZXZUSWt5ajAyYV94SHB2V3NXaHVzdFFvUkZRd2ZHZk9xV0wzZFJyZVFmQkVndjlWbXhlWkgwQi1OYjRrLWNscWlCUkdTa0x5MlBPY0VjME5HbVBqRU94YVU?oc=5",
-   "source": "Yahoo!ニュース",
-   "sourceUrl": "https://news.yahoo.co.jp",
-   "date": "2026-10-25T21:20:26.000Z",
-   "firstSeen": "2026-10-31T20:43:45.395Z",
-   "topics": [
-    "baystars"
-   ],
-   "players": [],
-   "official": false
-  },
-  {
-   "id": "b6f252ec44f3",
-   "title": "「どう責めるんですか」DeNA・レイノルズが痛恨被弾も…相川監督の信頼変わらず「ここまで頑張ってきてますし」【日本シリーズ2026】",
-   "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5QcFdSODVwOE1nXzV0cURNMEstMzF3NUFzdkswd01UWWRvd2l3X2xsZzhLSXdMY3ZuRkloR1E0Z2VkMFBNOTFOVkdPWFhBSkctVVptcQ?oc=5",
-   "source": "ベースボールチャンネル",
-   "sourceUrl": "https://www.baseballchannel.jp",
-   "date": "2026-10-25T21:20:09.000Z",
-   "firstSeen": "2026-10-31T20:43:45.395Z",
-   "topics": [
-    "baystars"
-   ],
-   "players": [],
-   "official": false
-  },
-  {
-   "id": "6faea47ae498",
-   "title": "【DeNA】尾形崇斗「本当に楽しかった」かつての仲間と大舞台で対戦 ５月にトレードで加入",
-   "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE9nU2JaV3ZoczZpQ0twbndLNm9RM2RwNVFSZ2tiMVE4Q0djM25DYjFFWFhCSDVwWVJXbGJha3JZbFdGdGVJSHE0?oc=5",
-   "source": "スポーツブル",
-   "sourceUrl": "https://sportsbull.jp",
-   "date": "2026-10-25T14:17:45.000Z",
-   "firstSeen": "2026-11-01T16:49:37.193Z",
-   "topics": [
-    "baystars"
-   ],
-   "players": [],
-   "official": false
-  },
-  {
-   "id": "5e868383189a",
-   "title": "被弾に泣いたリリーフ陣 DeNA相川監督「どう責めるんですか」",
-   "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1Xa1lFM1ZVWVNSZ3o2TXZSVEFtT1pyZkU0Y0ZJLXRpRmJ3Slk3azJxbkhxakx4QU9BYzlHMFJxd3JMb0FUWi1TOEp1ZWxTdkZ6Z01zUkM5TDF3bWRacnBBWXBJS0FFRnk0?oc=5",
-   "source": "毎日新聞",
-   "sourceUrl": "https://mainichi.jp",
-   "date": "2026-10-25T14:15:21.000Z",
-   "firstSeen": "2026-10-31T20:43:45.395Z",
-   "topics": [
-    "baystars"
-   ],
-   "players": [],
-   "official": false
-  },
-  {
-   "id": "114a480c7af9",
-   "title": "DeNA2連敗も「4つ勝つかどうかの戦い」 相川監督は切り替え強調「勝てるチャンス掴まないと」",
-   "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBqc2NlMzdMUmtaX3ViVUdEYlcxaHFWTlVSNGN6VmVsamNlWFgyZVpGUkE2TFF2UmpfWGNjRThTQi01R3ZnbXY0cDd5T2diSGd1WDgyS2lOM24?oc=5",
-   "source": "Full-Count",
-   "sourceUrl": "https://full-count.jp",
-   "date": "2026-10-25T14:07:47.000Z",
-   "firstSeen": "2026-10-31T20:43:45.395Z",
-   "topics": [
-    "baystars"
-   ],
-   "players": [],
-   "official": false
-  },
-  {
-   "id": "747ec5c0501c",
-   "title": "【DeNA】相川監督、痛恨連敗も「僕らが勝てるチャンスっていうのは当然あった…最後に勝つ」",
-   "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1tQUh6UE1VRmZJbE9oaEVfalg5TW5OVkpuUE1wQnhKZW5yb3BVRFFGZ1NxUVRKYWtVOVJzYlgwdl92ZEE3cmNpVHZBYlhiYWdGNzl2WU9HQnpmWWZZYlY1NFdRb0NNZGVNaUZObFlLZVfSAXhBVV95cUxNYk9CN0hnZUdta0xadDN1aEFQTVJBQ3lkOUY0OWlPSTZjUGRhTDNRZV9RWmJlSWVqcjRuVkcxc0swRUo0SXlLNzl3UUY5RnJGTnRnUWo0TFlCWGJacm9fdmd3LUpjWWVDNG9wV1p4MEVRZnczaUFneXI?oc=5",
-   "source": "日刊スポーツ",
-   "sourceUrl": "https://www.nikkansports.com",
-   "date": "2026-10-25T14:03:00.000Z",
-   "firstSeen": "2026-10-31T20:43:45.395Z",
-   "topics": [
-    "baystars"
-   ],
-   "players": [],
-   "official": false
-  },
-  {
-   "id": "f769eae41948",
-   "title": "今日の打撃成績",
-   "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE80UEd1RS1jbnV4NFFwaVJMaTA3RjVyaFRuaHZ3ZmhUc3BZSGs0dmdHRTdLc1VaaU1sV0tzUXRvN2hkekhITG5LVWVrbEVrcENRV0oyXzJWWE0zNWFjN1hPN2RBMTNweG1mdndpajBaamQ?oc=5",
-   "source": "横浜DeNAベイスターズ",
-   "sourceUrl": "https://sp.baystars.co.jp",
-   "date": "2026-10-25T12:06:38.000Z",
-   "firstSeen": "2026-11-02T07:42:51.847Z",
-   "topics": [
-    "baystars"
-   ],
-   "players": [],
-   "official": true
-  },
-  {
-   "id": "1ce4f0a52dd7",
-   "title": "【高校野球】横浜 ２年ぶり神宮大会に王手 小林鉄三郎「チームを絶対勝たせる。それがエース」",
-   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9FWExsbjl0SVl6Y0hxZEJqWUFsWlhxcnBqaW51YnluNEF5cnpmMTc3UWlpaVdoUzg5SE1WWDlDUEgyLUk1RGRtX1ZBR2JucnEwbjZRblJKWGtKY3BDWjRGMF9zSExsVTFlRDFvcmRPdERZTlBHYU4yekplUmpHTXfSAYcBQVVfeXFMT3JwbEJ4MUVrMnJKbWpSSExnQ0psdzhvS3QzcXJaTVJkbUVnMTh4QUtJT05fZEVTbndXaUNsZ19WX2NVNTBiSnBQYTR3cXJpLThFSXZlV3JyaWlaWWhuMm9XV0FvbHc5RHZOTGoyVVdJQXpYM2NzWGlJUDZ2RmRVeXhOSk8wRVdJ?oc=5",
-   "source": "日刊スポーツ",
-   "sourceUrl": "https://www.nikkansports.com",
-   "date": "2026-10-25T11:10:00.000Z",
-   "firstSeen": "2026-10-31T20:43:45.395Z",
-   "topics": [
-    "draft"
-   ],
-   "players": [
-    "小林鉄三郎"
-   ],
-   "official": false
-  },
-  {
-   "id": "1574bd553255",
-   "title": "【DeNA】尾形崇斗、トレード相手の山本祐大の左前打をきっかけに追加点を献上",
-   "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE0xbldFeUxQUHdqU093ZmVmN3VzSjRPQzlXRDBrQWswc2IyTEVQTHNERURiNGRiR1oxRkVTMG1Zb0lTODJpV0pTaUlKZTQxd0tTX0JpRjBJUER5OFJMRzZtYWZiWlcta1h6NE9fWlo4TFDSAXhBVV95cUxQWGplcXB2SDYtRWlfbFdZNWNPM1plWWlyakNGcktpZ2U1N1hrWDJLRW1TZ3M0amlrNDRIeWZNQlRTdmNOSmFEbmdsQW5YUVFVS1pDTEZ4OEZBYjhaU3o5S0ZlR0FOS3p4cWpDTVZtNzRUSUJyWHJXWFU?oc=5",
-   "source": "日刊スポーツ",
-   "sourceUrl": "https://www.nikkansports.com",
-   "date": "2026-10-25T11:05:26.000Z",
-   "firstSeen": "2026-10-31T20:43:45.395Z",
-   "topics": [
-    "baystars"
-   ],
-   "players": [],
-   "official": false
-  },
-  {
-   "id": "f3116c16dbaa",
-   "title": "DeNA・尾形崇斗、5月トレード相手のソフトバンク・山本祐大の安打を起点に追加点許す 庄子雄大が連日の打点【日本シリーズ第2戦】",
-   "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5QYldrYklZdnJaelF2ZzdOZGd5N25VdVZWZWhJVkRHZTJmdFZhN1dSODVjUndidlJUT1BSeXNLcms0c0IxTERNNVRYNjFQWFJTVUk5Ug?oc=5",
-   "source": "中日新聞Web",
-   "sourceUrl": "https://www.chunichi.co.jp",
-   "date": "2026-10-25T10:22:26.000Z",
-   "firstSeen": "2026-11-01T16:49:37.193Z",
-   "topics": [
-    "baystars"
-   ],
-   "players": [],
-   "official": false
-  },
-  {
-   "id": "d8fe3b9e8ef0",
-   "title": "横浜DeNAドラフト2位・保西雅則選手に球団があいさつ「日本を背負うスラッガーに」",
-   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9aYVBWX3FvRGxqeGdVZlhtYlozZG9PRDVEUWkxX05FV1FDUzFSZFBmQWc5ZjFMR0hvTlJ4d2tEZ2JTcF9Gbm1OMzFBWVRDUHo5YXpyOVh3RnUtczJJUUhXZjUzM2VGNTVNakFyYmdvWDh5ZnBhZzRsbzRXWTFiRnc?oc=5",
-   "source": "石川テレビ",
-   "sourceUrl": "https://news.yahoo.co.jp",
-   "date": "2026-10-25T10:15:01.000Z",
-   "firstSeen": "2026-10-31T20:43:45.395Z",
-   "topics": [
-    "baystars"
-   ],
-   "players": [],
-   "official": false
-  },
-  {
-   "id": "617e31440c9a",
-   "title": "横浜・小林鉄三郎がパーフェクトリリーフ 反省生かし「テンポを意識」 高校野球 秋季関東大会",
-   "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1NRy1Pb3RJZXJkWUVUYUV5UEU3RlpLSS0yWmpKZlYtazY0RXB3X0owdTRNSTg4OU9lSThpMnVRbF9GOEgycXhHUTR1WFdEVVk0QkFwLUMwcllXQmN1N21TaWlsWHZuR3ZPU0NoRHhTendoSEFQLUNVZGxGQQ?oc=5",
-   "source": "カナロコ",
-   "sourceUrl": "https://www.kanaloco.jp",
-   "date": "2026-10-25T10:10:00.000Z",
-   "firstSeen": "2026-10-31T20:43:45.395Z",
-   "topics": [
-    "draft"
-   ],
-   "players": [
-    "小林鉄三郎"
-   ],
-   "official": false
-  },
-  {
-   "id": "99b2aef92a8b",
-   "title": "ドラフト会議で横浜DeNAベイスターズから2位指名 航空石川・保西雅則選手のもとに球団関係者が指名挨拶",
-   "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNLWc0a3NRQ19jM0k4NGJGdGJrRnpGTWlyM3RnVjJjX2ZxaXc2dzB6bmU0NHg0a1ZyRDVJU1RTX2I0clNjakViQmFnNURaOVl5RVlvektScmpIbXVReHI4T2JhTmhqdW9fMUxrSGpPUDVIWnRUTjFYRzd2S0tMbE1kMkh0dFVHdw?oc=5",
-   "source": "日テレNEWS NNN",
-   "sourceUrl": "https://news.ntv.co.jp",
-   "date": "2026-10-25T08:35:00.000Z",
-   "firstSeen": "2026-10-31T20:43:45.395Z",
    "topics": [
     "baystars"
    ],
