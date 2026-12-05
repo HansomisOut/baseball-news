@@ -1,6 +1,34 @@
 {
  "items": [
   {
+   "id": "09ffb444df82",
+   "title": "【大学野球】明大新主将に田上夏衣外野手、打撃2冠でプロ注目来年ドラフト候補",
+   "url": "https://www.draft-kaigi.jp/university/univ-draftnews/90876/",
+   "source": "ドラフト会議ホームページ",
+   "sourceUrl": "https://www.draft-kaigi.jp",
+   "date": "2026-12-04T22:00:59.000Z",
+   "firstSeen": "2026-12-05T01:54:30.876Z",
+   "topics": [
+    "draft"
+   ],
+   "players": [],
+   "official": false
+  },
+  {
+   "id": "9eaa466fbfc4",
+   "title": "【DeNA】宮下朝陽、遊撃定位置奪取へ「打つことは負けたくない」来季目標は25発 契約更改",
+   "url": "https://www.nikkansports.com/baseball/news/202612040001451.html",
+   "source": "日刊スポーツ",
+   "sourceUrl": "",
+   "date": "2026-12-04T21:00:00.000Z",
+   "firstSeen": "2026-12-05T01:54:30.876Z",
+   "topics": [
+    "baystars"
+   ],
+   "players": [],
+   "official": false
+  },
+  {
    "id": "5699319d2c69",
    "title": "【DeNA】度会隆輝「すごいなぁ」オフを満喫、夜の夢の国で笑顔",
    "url": "https://www.nikkansports.com/baseball/news/202612040001727.html",
@@ -870,6 +898,20 @@
    "sourceUrl": "https://www.sanspo.com",
    "date": "2026-12-02T07:17:45.000Z",
    "firstSeen": "2026-12-02T17:29:37.207Z",
+   "topics": [
+    "baystars"
+   ],
+   "players": [],
+   "official": false
+  },
+  {
+   "id": "f40519a5c92f",
+   "title": "横浜ＤｅＮＡベイスターズ選手情報 - プロ野球",
+   "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxObHRadkJ4bUZlQWNPdGJ4M1l6bml4Mlppd19rSzRoYmNFQi1ieXNVSHhubGh2MjNhYTZFS1V4VFRYN2kzZWY2NzFGSEtuenpjNW1vYldSZmxKSGpjeGdFMi04ODFGcDlYczZzM05GZndUSG9kZHpFT054d0JJMGktTDV5WGlMUlpJeDFjUVpUWEFYR0RHcDBaVEtWWWJMVm4yT3lhaFFUV0pyR3dW?oc=5",
+   "source": "日刊スポーツ",
+   "sourceUrl": "https://www.nikkansports.com",
+   "date": "2026-12-02T06:14:41.000Z",
+   "firstSeen": "2026-12-05T01:54:30.876Z",
    "topics": [
     "baystars"
    ],
@@ -2862,6 +2904,20 @@
    "official": false
   },
   {
+   "id": "6ab43f7b3eeb",
+   "title": "DeNAのD7位・坂口渉、入団合意「食らいついていきたい」 愛車は…",
+   "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNbWJORjhCUjNONGlxSEp1bnpCbENJOW5kbE9qMlk0ZWRUZzhEbkpRRkFUUWlMSDhBeWlFNFNtZks0a0VRT1ROZzk3eDNTU3lNUC1zTmNZalZOdXVqclcweWdaQm9KTzdwNUZyZzJEZWpxQzM3aDU4a3pFaFVmTHdFTkF5UEpob2RLZTFkV3Q1ZVRJT253Sjl6Vw?oc=5",
+   "source": "サンスポ",
+   "sourceUrl": "https://www.sanspo.com",
+   "date": "2026-11-27T12:00:34.000Z",
+   "firstSeen": "2026-12-05T01:54:30.876Z",
+   "topics": [
+    "baystars"
+   ],
+   "players": [],
+   "official": false
+  },
+  {
    "id": "a503d8c3a908",
    "title": "【DeNA】森原康平「やっぱ悔しかったしキツかった」４月に右肘手術 開幕１軍目指す",
    "url": "https://www.nikkansports.com/baseball/news/202611270001373.html",
@@ -2925,6 +2981,20 @@
    "sourceUrl": "https://www.nikkei.com",
    "date": "2026-11-27T10:18:17.000Z",
    "firstSeen": "2026-11-29T02:10:23.860Z",
+   "topics": [
+    "baystars"
+   ],
+   "players": [],
+   "official": false
+  },
+  {
+   "id": "ec63ad2cfe6b",
+   "title": "登板なしに終わったDeNA森原康平は現状維持1億円 宮城滝太、勝又温史は増額",
+   "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9JaUQ0azFyNUFYNU5yVnN0Y2NnOWRKOTZBY0hWZng5LXgxU3FFRGFNRk1aVkFJQWxnMC1La2RsYnIxTXNjTjQ2TmtsUVFoTDd5SXpFd1VhQ3djRzFYREEzREF2RHBrMkRRSjVFb0l2dXVsS3NWanc?oc=5",
+   "source": "産経ニュース",
+   "sourceUrl": "https://www.sankei.com",
+   "date": "2026-11-27T09:36:00.000Z",
+   "firstSeen": "2026-12-05T01:54:30.876Z",
    "topics": [
     "baystars"
    ],
@@ -3116,8 +3186,8 @@
   {
    "id": "69ee471fb85c",
    "title": "チームによっては主力級！？ DeNAの現役ドラフト注目選手【1】ドラ1の“スター候補”だが…衝撃のコンバートに！？",
-   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9aYVJldE1UZmt2UlJYQ0tBUTlQNUlNazNkXzVYdnR5U05oSzhqU1Q2Y0JPLWlQdDNzVVZObDFqaGNHeUJxcjlwMjdxbGlRalljYmYwTGNpY2hQNEV2OHhjSTA3OFRucVpMQmxId3V0X1M2XzM4UVFka2lZTkFPUkk?oc=5",
-   "source": "Yahoo!ニュース",
+   "url": "https://www.baseballchannel.jp/npb/303420/",
+   "source": "ベースボールチャンネル",
    "sourceUrl": "https://news.yahoo.co.jp",
    "date": "2026-11-27T03:04:30.000Z",
    "firstSeen": "2026-11-27T12:34:19.465Z",
@@ -3605,6 +3675,20 @@
    "sourceUrl": "https://news.yahoo.co.jp",
    "date": "2026-11-26T07:43:11.000Z",
    "firstSeen": "2026-11-26T09:36:35.053Z",
+   "topics": [
+    "baystars"
+   ],
+   "players": [],
+   "official": false
+  },
+  {
+   "id": "51d7eb1b47ce",
+   "title": "「来シーズンこそ優勝したい」横浜DeNAベイスターズ・牧秀悟選手、プロ野球のベストナイン…長野・中野市出身、3年ぶり3度目…ホームランはキャリア最多の30本をマーク | SBC NEWS | 長野のニュース | SBC信越放送 (1ページ)",
+   "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBDay05QUNLMVZxVUN2ZWVvNGk5dFFnQzZ2RnVOWXNGbGtnRkZWaUNYMFdZSk5wSkpBM1VjLXk4Qkx2VE9RaHFtMFloaGs4TkFyWFF0dzVwN0xaRXMyaXczMFNNZV9kRzA?oc=5",
+   "source": "TBS NEWS DIG",
+   "sourceUrl": "https://newsdig.tbs.co.jp",
+   "date": "2026-11-26T07:41:00.000Z",
+   "firstSeen": "2026-12-05T01:54:30.876Z",
    "topics": [
     "baystars"
    ],
@@ -10452,6 +10536,34 @@
    "sourceUrl": "https://topics.smt.docomo.ne.jp",
    "date": "2026-11-20T08:00:00.000Z",
    "firstSeen": "2026-12-01T21:18:21.293Z",
+   "topics": [
+    "baystars"
+   ],
+   "players": [],
+   "official": false
+  },
+  {
+   "id": "a7bf53a13b7f",
+   "title": "DeNA's Draft Picks: A Thorough Evaluation of the 7 Selected Players! Expectations for 1st-Round Pick Sena Hoshino and the 'Lingering Doubts' About Picks from the 3rd Round Onward｜プロアマ野球研究所（PABB‐lab）",
+   "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBRLXdyaWJXQ05ocVBlTUx4SnRaM0taMTY1RDN3ajdjS0ZBQ3B5eXZSb1c4YjVZRG1NRnpMWkJXSGJrVTgwMFZDMGp5aHlJbnZFc0xzX0VadklpVnc?oc=5",
+   "source": "note",
+   "sourceUrl": "https://note.com",
+   "date": "2026-11-20T08:00:00.000Z",
+   "firstSeen": "2026-12-05T01:54:30.876Z",
+   "topics": [
+    "baystars"
+   ],
+   "players": [],
+   "official": false
+  },
+  {
+   "id": "e45ba7ce700f",
+   "title": "「最後のシーズンになるかもしれない」ＤｅＮＡ宮崎、６年契約最終年の決意 契約更改",
+   "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1VZ2JsYzd3VGtHOTVoTmZRWE5ucjdQSDZBeDByNHc1MXoyY3I5OE9ubEZnS3VKYWo1ZUVyUmhLaWx5b2JkSzhUT0ZSSEtIR2gtV3dQck9mbWVtSllmMm0tcm8weFN5cmcxTWl2cTZjUTRoREtnVFRBOA?oc=5",
+   "source": "カナロコ",
+   "sourceUrl": "https://www.kanaloco.jp",
+   "date": "2026-11-20T08:00:00.000Z",
+   "firstSeen": "2026-12-05T01:54:30.876Z",
    "topics": [
     "baystars"
    ],
@@ -21441,132 +21553,6 @@
    "players": [
     "川本晴大"
    ],
-   "official": false
-  },
-  {
-   "id": "6a0cbbc9310c",
-   "title": "【近畿大会】大阪桐蔭・川本晴大が14与四死球で降板、衝撃155キロ計測も…おかわりジュニアが救援 (2026年10月31日掲載)",
-   "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1YWlVEcVZLbXktb2ZXR25mWjF3T2VKdWlZTGFaNlMyMFFLSDkxZ1ljQTloSDFzQ3A3bEQ2bk96NWlIdl9RdFhseWlmZFU1T0xZUVpPbUpRMjZMN3JuMlE?oc=5",
-   "source": "ライブドアニュース",
-   "sourceUrl": "https://news.livedoor.com",
-   "date": "2026-10-31T01:50:38.000Z",
-   "firstSeen": "2026-10-31T20:43:45.395Z",
-   "topics": [
-    "draft"
-   ],
-   "players": [
-    "川本晴大"
-   ],
-   "official": false
-  },
-  {
-   "id": "7d90551efc5a",
-   "title": "【高校野球】大阪桐蔭・川本晴大、自己最速１５５キロ計測も６回途中７失点で降板 １４四死球の乱調 バランス崩して倒れ込む場面も ６回終了でスコアは５―７",
-   "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxON21wRF8xdmVWZlRJbTNiZU9oZG9lY0tGZGxRRElHdlU0SkE5RXNHc1cyRTl2UkxkLXhMMDZuQVB0YWg2aGpOYl9aVVhLQnFFMERoN3ROakdLUUpNcnZ3QW9KTG0wNDFlbk9telhKV3FhTHo1QXVVWnJQdnZCdzczY0toRUFRb1Bkb3I0NTJ3?oc=5",
-   "source": "スポーツ報知",
-   "sourceUrl": "https://news.yahoo.co.jp",
-   "date": "2026-10-31T01:50:36.000Z",
-   "firstSeen": "2026-10-31T20:43:45.395Z",
-   "topics": [
-    "draft"
-   ],
-   "players": [
-    "川本晴大"
-   ],
-   "official": false
-  },
-  {
-   "id": "6583f237b03c",
-   "title": "【高校野球】大阪桐蔭・川本晴大、自己最速１５５キロ計測も６回途中７失点で降板 １４四死球の乱調 バランス崩して倒れ込む場面も ６回終了でスコアは５―７ (2026年10月31日掲載)",
-   "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBPSkUtSlZyZzE3aEVjRXJtT0pxaXNKdXY1Ul9sNVp5blJaOHRzMXBDNlctTzEzdElQbEZkVjlwYnVuV190bFpkQjQyQU9NY0ZQd2R6WjM0dFpBVFNUM1E?oc=5",
-   "source": "ライブドアニュース",
-   "sourceUrl": "https://news.livedoor.com",
-   "date": "2026-10-31T01:50:00.000Z",
-   "firstSeen": "2026-10-31T20:43:45.395Z",
-   "topics": [
-    "draft"
-   ],
-   "players": [
-    "川本晴大"
-   ],
-   "official": false
-  },
-  {
-   "id": "c80a6ba056d4",
-   "title": "【近畿大会】大阪桐蔭・川本晴大が14与四死球で降板、衝撃155キロ計測も…おかわりジュニアが救援",
-   "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQUHFwNFY4eWhGTG1pczB6ZmN2QmozZFZXVUROVGhTTXJxc2FZTkpYOUp5Z2w1Y2ZYbkVIMUN3SnY4SXdyUG92TmdQbHdRVnJ0REtCeXJtQ2gyVXBCeWRPUVFnaUhZR1lUMmhVb3RPRkhCeC1GVGhFZXdPWWtGNS1OZnZaZkxqMzhETWtTM3J6Yw?oc=5",
-   "source": "スポニチ Sponichi Annex",
-   "sourceUrl": "https://www.sponichi.co.jp",
-   "date": "2026-10-31T01:48:00.000Z",
-   "firstSeen": "2026-10-31T20:43:45.395Z",
-   "topics": [
-    "draft"
-   ],
-   "players": [
-    "川本晴大"
-   ],
-   "official": false
-  },
-  {
-   "id": "a19c9ea5a912",
-   "title": "【画像】【近畿大会】大阪桐蔭「来秋目玉」川本晴大が驚がく155キロ計測！5回までに苦投10与四死球も打線援護",
-   "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE0wTVIwYklFd3Q2THVFdUdHTWpiNEsxb1pwWG1PZVpxY1hkWFdRTWxfNUlEeGw0RGpHdjF6OE5CLWZvcE9vRnhnblFCQUdJbDNDOU9PdGlBeUtWdk9ueGtyREZVdVhBV3RTN0g1WjlHemlDWlJscXVtWHA2RjI?oc=5",
-   "source": "ライブドアニュース",
-   "sourceUrl": "https://news.livedoor.com",
-   "date": "2026-10-31T01:34:49.000Z",
-   "firstSeen": "2026-11-01T21:13:32.506Z",
-   "topics": [
-    "draft"
-   ],
-   "players": [
-    "川本晴大"
-   ],
-   "official": false
-  },
-  {
-   "id": "d26375f270e2",
-   "title": "【近畿大会】大阪桐蔭「来秋目玉」川本晴大が驚がく155キロ計測！5回までに苦投10与四死球も打線援護",
-   "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPSXZOR3Y1Um5ZNjFFQ0d0QnlfYm0tQ3F0d29YRElQNktzUFJaczl0R1ZmWVdxajVtZ3p3NkVBVWRQb25RNTRTY1JVRVNHLTJyNTVZdnBGWmNSdnJvNnRUSkNENE8wMDVPMVNtSUViT0FuRDNPb2N5QWZRMEpPYUFwLUFvX0xQU1g3cDNRbU40Yw?oc=5",
-   "source": "スポニチ Sponichi Annex",
-   "sourceUrl": "https://www.sponichi.co.jp",
-   "date": "2026-10-31T01:34:00.000Z",
-   "firstSeen": "2026-10-31T20:43:45.395Z",
-   "topics": [
-    "draft"
-   ],
-   "players": [
-    "川本晴大"
-   ],
-   "official": false
-  },
-  {
-   "id": "c017e736127b",
-   "title": "【硬式野球】（78）立大戦事前インタビュー③ 落合智哉主将、小林隼翔内野手 – 明大スポーツ新聞部",
-   "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTFB2Zk90ZEU3S2ZsSXFIUV96Sm55S2t6ZkRXVXBwU191NzI2UHIxOVZESmVuX2l3UVZuZ1V3TGNMSWkyYm9DWm1ISHR3?oc=5",
-   "source": "明治大学体育会競走部",
-   "sourceUrl": "https://meisupo.net",
-   "date": "2026-10-31T01:33:19.000Z",
-   "firstSeen": "2026-10-31T20:43:45.395Z",
-   "topics": [
-    "draft"
-   ],
-   "players": [
-    "小林隼翔"
-   ],
-   "official": false
-  },
-  {
-   "id": "a6fb744c0225",
-   "title": "DeNAに“下剋上の完結”を許さなかった王者ソフトバンクの横綱相撲 元巨人スコアラーが語るCSと日本シリーズの違い",
-   "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9IQlZVRlJrRkxXMVIxSjB2SV9NWjhDZGYtZU5CT3g0ZjgxYkZKLVA0dDVqcEpaY0Q0LTRPWHVaRlFob214NnJVX2tJMzBhQ1ZXSTJFLWVXSl8wcGJzcFkwZGcyQUJiZUplQ21nRVNn?oc=5",
-   "source": "スポーツナビ",
-   "sourceUrl": "https://sports.yahoo.co.jp",
-   "date": "2026-10-31T01:25:00.000Z",
-   "firstSeen": "2026-10-31T20:43:45.395Z",
-   "topics": [
-    "baystars"
-   ],
-   "players": [],
    "official": false
   }
  ],
