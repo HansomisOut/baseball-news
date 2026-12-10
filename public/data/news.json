@@ -1,6 +1,284 @@
 {
  "items": [
   {
+   "id": "c8a0c7ae6e75",
+   "title": "7.その他",
+   "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOZlUxdmZtQU9Ub1UzMW1pWGtfTWJlTEgzUUtnVlRMVC1DdHlIMGhtZmMwY0RJcmNfWTZKWEdFOEt3RlRUVGdVc1QxbGI1MHFQYXZ4VkM0c1I4UDZqQ3dCbExhRG5vU0tVYjJXZmdJa1Q5NXNVbTYtMW5EX0FhNWFzREFnWFJvQTlLMUp1anYxQ1pnbEFialY5YV84YUZVWHJ2WHZZNmRRLTVackJU?oc=5",
+   "source": "横浜DeNAベイスターズ",
+   "sourceUrl": "https://faq.baystars.co.jp",
+   "date": "2026-12-10T12:00:39.000Z",
+   "firstSeen": "2026-12-10T19:52:35.268Z",
+   "topics": [
+    "baystars"
+   ],
+   "players": [],
+   "official": true
+  },
+  {
+   "id": "d9d6460d89aa",
+   "title": "【DeNA】東克樹メジャーへの思い“封印”「横浜でしっかり」４年総額20億円規模の大型契約",
+   "url": "https://www.nikkansports.com/baseball/news/202612100001515.html",
+   "source": "日刊スポーツ",
+   "sourceUrl": "",
+   "date": "2026-12-10T10:13:21.000Z",
+   "firstSeen": "2026-12-10T19:52:35.268Z",
+   "topics": [
+    "baystars"
+   ],
+   "players": [],
+   "official": false
+  },
+  {
+   "id": "7e8415c05b45",
+   "title": "【DeNA】坂本裕哉「新しい肩を手に入れた感じ」リハビリ順調 400万減4000万円で更改",
+   "url": "https://www.nikkansports.com/baseball/news/202612100001511.html",
+   "source": "日刊スポーツ",
+   "sourceUrl": "",
+   "date": "2026-12-10T10:09:47.000Z",
+   "firstSeen": "2026-12-10T19:52:35.268Z",
+   "topics": [
+    "baystars"
+   ],
+   "players": [],
+   "official": false
+  },
+  {
+   "id": "8d1e448e2801",
+   "title": "東は４年総額２０億円＝プロ野球・ＤｅＮＡ",
+   "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5JVVAyUVZZaWlxblNEMDJ6cHlKNDc2ck05SWF3UmNIR1BUa3pTNjFMMFZ3U01DVjhaMkVVN2xqekRUWWktY3pmZ1RCYVZoVjVRTDZnVg?oc=5",
+   "source": "時事通信ニュース",
+   "sourceUrl": "https://sp.m.jiji.com",
+   "date": "2026-12-10T09:53:00.000Z",
+   "firstSeen": "2026-12-10T19:52:35.268Z",
+   "topics": [
+    "baystars"
+   ],
+   "players": [],
+   "official": false
+  },
+  {
+   "id": "fffea0587c45",
+   "title": "【大学野球】国学院大の新主将に横浜出身・緒方漣が就任 副将は４人体制で来春リーグ戦で２季ぶりＶ狙う…東都大学",
+   "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxONEpXdUhQU3F3SUVxSEM1X2IyUHBWQ08wZzBwTGt5djI1OEZrWG5mSG94YUNRVUdoakZTUXJKd1B0bFNBU2NfcEZ3MDNXcTFRUDZVc0ZkY2pFOW44NFk2My1NbUJPQlVoSFNEekFLVzBBanFWc2JiX1ozY0t6OF96bGxqdTJYNm9icl9nQkp3?oc=5",
+   "source": "Yahoo!ニュース",
+   "sourceUrl": "https://news.yahoo.co.jp",
+   "date": "2026-12-10T08:46:08.000Z",
+   "firstSeen": "2026-12-10T19:52:35.268Z",
+   "topics": [
+    "draft"
+   ],
+   "players": [
+    "緒方漣"
+   ],
+   "official": false
+  },
+  {
+   "id": "1dc1589b042a",
+   "title": "関大・百合沢飛、わずか11球で三者連続三振 ロッテ・米沢と二枚看板だった大型左腕 侍ジャパン大学代表候補に「ドラフトの目玉」",
+   "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1uNXJ3VEZVU3VvbVFwaW15ZUV0ZklmRlBMa1F5bmJ1aHBybmNMdXZzU0NGdXdaVzJodDJnWEx2ZDcyMHVRRmlFVm5Mc1E3YjVucmJ4MXFPekRmQQ?oc=5",
+   "source": "AERA DIGITAL",
+   "sourceUrl": "https://dot.asahi.com",
+   "date": "2026-12-10T08:30:00.000Z",
+   "firstSeen": "2026-12-10T19:52:35.268Z",
+   "topics": [
+    "draft"
+   ],
+   "players": [
+    "百合澤飛"
+   ],
+   "official": false
+  },
+  {
+   "id": "dea1ca5fcba4",
+   "title": "国学院大が新体制発表 主将は緒方漣／東都（写真・画像 1/1）",
+   "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOcjliUXVRZjlxX0pVLTNaX1QwQTgwbldZNUV1S0dad0VtdUhpV3E1Z2dZaTVidWRyR0g5YnA3ZXEyLUJOMVhCenZsRjJzYTVFWnlDc1FtYS1XeDBjc2ZqRTlPUzVPYkdKQWttXzZtUWRraFV3amRjZ1JJNTdMc202SlZVS2R4NHRXRFFVUnN2VGlzcDY4OXluQjZCXzVXREd2?oc=5",
+   "source": "サンスポ",
+   "sourceUrl": "https://www.sanspo.com",
+   "date": "2026-12-10T08:20:43.000Z",
+   "firstSeen": "2026-12-10T19:52:35.268Z",
+   "topics": [
+    "draft"
+   ],
+   "players": [
+    "緒方漣"
+   ],
+   "official": false
+  },
+  {
+   "id": "e912e4f8d2eb",
+   "title": "国学院大が新体制発表 主将は緒方漣／東都",
+   "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOME1JUndlbmlUYXU2TlFCY2tjdzc3enc5STJ3VXlTMU5jbkw0MjhUYmpXQ2FNcWQzZDQ1eW42SmxMamh0VXQtZm43UFlxQWJ5OU9PNFdoWDV6MlJMODF0TlE5SnFUVzZVNW0xUFVOTGNrUUZnTkljQTlTaU1IWFFNV1YyRUdXVThtaG4zVDVNQUNNNElHYnc0Y3htRUk0dw?oc=5",
+   "source": "サンスポ",
+   "sourceUrl": "https://www.sanspo.com",
+   "date": "2026-12-10T08:20:43.000Z",
+   "firstSeen": "2026-12-10T19:52:35.268Z",
+   "topics": [
+    "draft"
+   ],
+   "players": [
+    "緒方漣"
+   ],
+   "official": false
+  },
+  {
+   "id": "85087cb2fb98",
+   "title": "2027年ドラフト「1位競合レベル」は3人！ 大城海翔、百合沢飛、真鍋慧だけじゃない…最終学年で大化けしそうな逸材たち 大学生81人を徹底格付け｜プロアマ野球研究所（PABB‐lab）",
+   "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5wYlh0ZEhMRUhwODlYcDhPRVJBdVUybmNlaXdpTEZkczRyWU1oazVFakVoOUE3Q29aXy1ZOW0tRVJxeU51dlQ3NXF3TWoyTHV6YjhZ?oc=5",
+   "source": "note",
+   "sourceUrl": "https://note.com",
+   "date": "2026-12-10T08:00:00.000Z",
+   "firstSeen": "2026-12-10T19:52:35.268Z",
+   "topics": [
+    "draft"
+   ],
+   "players": [
+    "百合澤飛",
+    "真鍋慧",
+    "大城海翔"
+   ],
+   "official": false
+  },
+  {
+   "id": "ff73ca6bfeb5",
+   "title": "【DeNA】エース東克樹「歴史に名を刻みたい」来季国内FA可能性も４年総額20億円サイン",
+   "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE11T0luN0ttNjVJMmtJMU1EN2Y0ODM5bXg5V2RRQmFjSm9OMDVZa29MYm1KMnNwbkpXTXFSS2RhdDlYbDBMVGUw?oc=5",
+   "source": "スポーツブル",
+   "sourceUrl": "https://sportsbull.jp",
+   "date": "2026-12-10T07:55:16.000Z",
+   "firstSeen": "2026-12-10T19:52:35.268Z",
+   "topics": [
+    "baystars"
+   ],
+   "players": [],
+   "official": false
+  },
+  {
+   "id": "339f6031b046",
+   "title": "戦力外から71日…DeNAの“慶大出身右腕”が自身2度目の育成契約 背番号「35」→「128」",
+   "url": "https://www.baseballchannel.jp/npb/305612/",
+   "source": "ベースボールチャンネル",
+   "sourceUrl": "",
+   "date": "2026-12-10T07:46:25.000Z",
+   "firstSeen": "2026-12-10T19:52:35.268Z",
+   "topics": [
+    "baystars"
+   ],
+   "players": [],
+   "official": false
+  },
+  {
+   "id": "6902c1871373",
+   "title": "DeNA・東克樹、総額20億円規模の4年契約「横浜に愛があるのは間違いない」",
+   "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOQjgxeXdvTWFrNkctMzB5RzYxWFhtaFVlb1NFTDBiWWttaDc5TlR1Z3JjM1RkR2w1dWtEVVJidzZCcl9kd2R2OUJoSFhnUmlPQ2IxLUIzSDRrelhvb2V3ak54UnphN09rU1RmY0ZjR1d0N0VuM2VzQ3psOUgwNE92MXFyMFQwLTZheV8xeDlDSU5rN0dvUzZDaw?oc=5",
+   "source": "サンスポ",
+   "sourceUrl": "https://www.sanspo.com",
+   "date": "2026-12-10T07:14:55.000Z",
+   "firstSeen": "2026-12-10T19:52:35.268Z",
+   "topics": [
+    "baystars"
+   ],
+   "players": [],
+   "official": false
+  },
+  {
+   "id": "439e0a38fd25",
+   "title": "DeNA東克樹、メジャー移籍を“封印”「挑戦を断念」 4年総額20億円…「横浜でしっかり」",
+   "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBxa0NEYjJiQlJjUDd4YUFyZlcwUnZmRmFFajBRcllLT1VlRVA1TDA0VW9OY2JSRGRxYk1JUEdzcmREdHFwUHp0b3gyM2YxQXZNVjc2Y0xKY3k?oc=5",
+   "source": "Full-Count",
+   "sourceUrl": "https://full-count.jp",
+   "date": "2026-12-10T06:40:17.000Z",
+   "firstSeen": "2026-12-10T19:52:35.268Z",
+   "topics": [
+    "baystars"
+   ],
+   "players": [],
+   "official": false
+  },
+  {
+   "id": "c36167d0c0ed",
+   "title": "DeNA東克樹、4年総額20億円で契約「横浜に愛がある」 4年連続2桁勝利…「このチームで優勝を」",
+   "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9LX01JS0tBMEg5WTVTd2FUTmZ1eVNVYnZUYTJscUE3ZExmazNXakYxd2hGSjB2WUp3T2sxb3M3QjJSdUJldjdoOUFzZHBmMXZhR21RNXBzQ2I?oc=5",
+   "source": "Full-Count",
+   "sourceUrl": "https://full-count.jp",
+   "date": "2026-12-10T06:03:42.000Z",
+   "firstSeen": "2026-12-10T19:52:35.268Z",
+   "topics": [
+    "baystars"
+   ],
+   "players": [],
+   "official": false
+  },
+  {
+   "id": "c3239dbd9637",
+   "title": "DeNA、橋本達弥と育成再契約 背番号は『128』",
+   "url": "https://baseballking.jp/ns/715022/",
+   "source": "BASEBALL KING",
+   "sourceUrl": "",
+   "date": "2026-12-10T05:05:59.000Z",
+   "firstSeen": "2026-12-10T19:52:35.268Z",
+   "topics": [
+    "baystars"
+   ],
+   "players": [],
+   "official": false
+  },
+  {
+   "id": "e3576240fcfb",
+   "title": "横浜DeNAベイスターズ2027年シーズン 編成状況【12月10日更新】",
+   "url": "https://baseballking.jp/ns/713613/",
+   "source": "BASEBALL KING",
+   "sourceUrl": "https://baseballking.jp",
+   "date": "2026-12-10T05:00:00.000Z",
+   "firstSeen": "2026-12-10T19:52:35.268Z",
+   "topics": [
+    "baystars"
+   ],
+   "players": [],
+   "official": false
+  },
+  {
+   "id": "de276b072386",
+   "title": "ベイスターズ関根大気選手が現役ドラフトでヤクルトへ移籍（tvkニュース（テレビ神奈川））",
+   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFA1UENUUFRMaFNlVjRySnNfN3pORW5wc3R0QUtPbThlazkzR1dDcldGbmYtM1ctUVhwbllDVHpVaDFfLTdfV1lqVFJ1RVRQeFRSTmtNeUhrMVVtb1FDelRNQmhKUktKTUVwc3BvV0xUWDdMY0Z0TENldXY5a2dNUUk?oc=5",
+   "source": "Yahoo!ニュース",
+   "sourceUrl": "https://news.yahoo.co.jp",
+   "date": "2026-12-10T04:16:42.000Z",
+   "firstSeen": "2026-12-10T19:52:35.268Z",
+   "topics": [
+    "baystars"
+   ],
+   "players": [],
+   "official": false
+  },
+  {
+   "id": "02f80d89bff2",
+   "title": "ベイスターズ関根大気選手が現役ドラフトでヤクルトへ移籍",
+   "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5lb0o0YThWck9kbmE4QUpSRUJxSUFUbjhKczF1UzZIcHF6eG53M3ZOOGtOdnFNQWh5Umh5WFk2UVdqa1loc214bFZFQ3RGZ1lBOXZNX1lZZV91YXNGbTJJS2VkVVJxV2VuMHZNbGRR?oc=5",
+   "source": "au Webポータル",
+   "sourceUrl": "https://article.auone.jp",
+   "date": "2026-12-10T04:15:51.000Z",
+   "firstSeen": "2026-12-10T19:52:35.268Z",
+   "topics": [
+    "baystars"
+   ],
+   "players": [],
+   "official": false
+  },
+  {
+   "id": "6f9816c9c519",
+   "title": "現役ドラフトでもっとも成功したのはどの球団!?【セ・リーグAクラス編】阪神・巨人は若手有望株の獲得に成功で高評価！DeNAは実績十分の外野手放出も…",
+   "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE04Rk1ueXVyVHRwcEZEaV9tZE05Sm1YeGNNOHhjVDdmN1FxLV9tZkNhYmRndVRGSUFuazVXVHBVZ3BzTzRVby1IVU8zNHltckxPbkE?oc=5",
+   "source": "高校野球ドットコム",
+   "sourceUrl": "https://www.hb-nippon.com",
+   "date": "2026-12-10T03:52:39.000Z",
+   "firstSeen": "2026-12-10T19:52:35.268Z",
+   "topics": [
+    "baystars"
+   ],
+   "players": [],
+   "official": false
+  },
+  {
    "id": "9db4f3d11627",
    "title": "現役ドラフトで最も成功したのはどの球団!?【セ・リーグAクラス編】阪神・巨人は若手有望株の獲得に成功で高評価！DeNAは実績十分の外野手放出も…",
    "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE04Rk1ueXVyVHRwcEZEaV9tZE05Sm1YeGNNOHhjVDdmN1FxLV9tZkNhYmRndVRGSUFuazVXVHBVZ3BzTzRVby1IVU8zNHltckxPbkE?oc=5",
@@ -7451,6 +7729,22 @@
    "official": false
   },
   {
+   "id": "bdde5375ab0f",
+   "title": "エース小林鉄三郎の完投で横浜が２年ぶり頂点",
+   "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOOHdFR2RXUDJpZDRMVHJwdmxuMndjeVdjSjQ5SElRRnFMeTViSkM3bnZHc2luOTEyTmQ1TU9QcHBtR3NtT1dPYkNTR1ZZVk9TLWQ3c05xd2gxaTRpaGtiYzJOcXljYmJPbkktZUhrVFM3cmdaQ3F4ZUJCcHpDNWxaNDRTNlRIcFRkTnptWTU3enV4cmpsaDNaVW41Uzdsbk93TVI1UlRGU1Y?oc=5",
+   "source": "バーチャル高校野球",
+   "sourceUrl": "https://vk.sportsbull.jp",
+   "date": "2026-11-25T03:31:03.000Z",
+   "firstSeen": "2026-12-10T19:52:35.268Z",
+   "topics": [
+    "draft"
+   ],
+   "players": [
+    "小林鉄三郎"
+   ],
+   "official": false
+  },
+  {
    "id": "6c2bcd38943f",
    "title": "横浜が２年ぶり３度目の神宮大会Ｖ！エース・小林鉄三郎が完投「決勝は自分の力で」仙台育英戦１５６球熱投で完全覚醒 女房役の脇山が大会新記録の２打点で援護 松坂大輔ら過去２度は神宮Ｖ→センバツＶ",
    "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE03aGd6YkRBUWlMMGo4R2ZQVkR4RnBmOTkzdjZTQWh1dWdXRHltU013UEkzUnVETmRPNWdJMmFHb2Z0V1NxS3VB?oc=5",
@@ -10746,6 +11040,22 @@
     "baystars"
    ],
    "players": [],
+   "official": false
+  },
+  {
+   "id": "b4dc533c685a",
+   "title": "大阪商業大・真鍋慧選手インタビュー | 第57回 明治神宮野球大会 大学の部 イニング動画",
+   "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPeVNLS2dtdEdzd0dqRXBFTTNaSXNMUzduZGZsVnI0eU9Zd1lNbmsyMC1pZU9xSUxtOEhDeV9YSjhnZzZ3N1dyNzF0S3FOTHRsMHJkZDBROGxfN1hJMFEzbzhIZjRmcXBQUnAzaThNM1hUUmJyeVphZV9kVWduUFVQdzl6eEs2M2VpTDBVU1AzMVgzT0pUdFdPdVd3QlBRT3c4aE5wNTh2b2xXT2N2ZWY0ODFqdTFaZw?oc=5",
+   "source": "バーチャル高校野球",
+   "sourceUrl": "https://vk.sportsbull.jp",
+   "date": "2026-11-22T08:00:00.000Z",
+   "firstSeen": "2026-12-10T19:52:35.268Z",
+   "topics": [
+    "draft"
+   ],
+   "players": [
+    "真鍋慧"
+   ],
    "official": false
   },
   {
@@ -21236,300 +21546,6 @@
    ],
    "players": [],
    "official": false
-  },
-  {
-   "id": "37494d31a6a5",
-   "title": "「ジャイアンツOB vs ベイスターズOB」（11/15・静岡）における一部観戦座席の使用不可に伴う取り扱い変更について",
-   "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE01dkV6a1c1V3BkalB4S0VNRU9kVWFLY2NpR0lPcjRMODlHMWJqaERaY2lOQ1V5eVhXVGg3aFNTdXNQbWhhYi0xTw?oc=5",
-   "source": "読売巨人軍公式サイト",
-   "sourceUrl": "https://www.giants.jp",
-   "date": "2026-11-06T09:34:56.000Z",
-   "firstSeen": "2026-11-06T15:57:52.332Z",
-   "topics": [
-    "baystars"
-   ],
-   "players": [],
-   "official": false
-  },
-  {
-   "id": "94bca51a4587",
-   "title": "元DeNA神助っ人が“意味深投稿” 去就報道から数日後…振り返った日本での時間",
-   "url": "https://full-count.jp/2026/11/06/post2041525/",
-   "source": "Full-Count",
-   "sourceUrl": "https://full-count.jp",
-   "date": "2026-11-06T08:16:50.000Z",
-   "firstSeen": "2026-11-06T15:57:52.332Z",
-   "topics": [
-    "baystars"
-   ],
-   "players": [],
-   "official": false
-  },
-  {
-   "id": "f646a5510355",
-   "title": "「選手がキラキラして見えましたよ」“驚きの転身”を発表した元DeNA三嶋一輝が古巣の戦いぶりに思ったコト「足りないなにか、を追求してほしい」",
-   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBQMllTM2VmZko2R2lzOVVrbVU4X3NDM0ZqbDJ1Z1RTR2pCa0ZvUXpFeHA0NDhpNTBWZFh2YzBWVHlVemFwOGxoOEtCWkhwNXBMdXpPRGIyVDZqdkZ1Wm1SVGQ3QmNQdnJRaS14U1hDMF9KS2JlWjZYV1I1bmdIRDg?oc=5",
-   "source": "Number Web",
-   "sourceUrl": "https://news.yahoo.co.jp",
-   "date": "2026-11-06T08:01:14.000Z",
-   "firstSeen": "2026-11-06T15:57:52.332Z",
-   "topics": [
-    "baystars"
-   ],
-   "players": [],
-   "official": false
-  },
-  {
-   "id": "0def1d5d71ff",
-   "title": "2027年シーズン コーチ契約について",
-   "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1DTUpXdDJLdzgxMDRReVJfOUFzb3BxTHYwNG5kd0M4TmtVU2R0SVFZLVFfcGQ2Y1lVTHhtXzlraXY2VlRhQ0NNQllmX3lEY3JOWDg2LVNaWkFybWdrektr?oc=5",
-   "source": "横浜DeNAベイスターズ",
-   "sourceUrl": "https://sp.baystars.co.jp",
-   "date": "2026-11-06T08:00:00.000Z",
-   "firstSeen": "2026-12-04T19:15:03.449Z",
-   "topics": [
-    "baystars"
-   ],
-   "players": [],
-   "official": true
-  },
-  {
-   "id": "9101bb963612",
-   "title": "「選手がキラキラして見えましたよ」“驚きの転身”を発表した元DeNA三嶋一輝が古巣の戦いぶりに思ったコト「足りないなにか、を追求してほしい」（石塚隆）",
-   "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9JYlhjc2NMclZ0cDdDUnJMZVNWVXltNmEyNDZ2V1M5cG5lZEZQRmYzRVl1VXNER3NBUXNhS2RENlAzS1VTb0J3REp5SUpRVGNQNkdoVXFhbkJmTzY2THNR?oc=5",
-   "source": "Number Web",
-   "sourceUrl": "https://number.bunshun.jp",
-   "date": "2026-11-06T08:00:00.000Z",
-   "firstSeen": "2026-11-06T15:57:52.332Z",
-   "topics": [
-    "baystars"
-   ],
-   "players": [],
-   "official": false
-  },
-  {
-   "id": "6dc30a6cd92b",
-   "title": "【MY BAYSTARS】プロデュースグルメ＆HIGHLIGHT SCENES -SEPTEMBER ＆ OCTOBER-ガチャ販売！ニュース限定カードも配布",
-   "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1zTkdXUjI1Zm5qU1VHNWVib2p1bGVuVVJhd1A4OWY5SmhWdlhlUnhWRzBEMElGUXdwRUNjdG1nUmgyTGs5cUZHcUFEYzFtb2xUNWtQaTRwc2pHYUxIZTlLSg?oc=5",
-   "source": "横浜DeNAベイスターズ",
-   "sourceUrl": "https://www.baystars.co.jp",
-   "date": "2026-11-06T07:57:52.000Z",
-   "firstSeen": "2026-11-06T15:57:52.332Z",
-   "topics": [
-    "baystars"
-   ],
-   "players": [],
-   "official": true
-  },
-  {
-   "id": "caee323afa39",
-   "title": "【DeNA】前オリックス投手コーチの牧野塁氏と来季コーチ契約 コーチポジションと背番号は決まり次第発表",
-   "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTFAtMFY0ekN5Vlpramc4WnJoR1RQZ1RRRXh0X2k2bzRmczBIVWo1bFFCVktIaHN6Y21NemlWRjdzREwzdTY0UVoySmpvZkV0QUk5Ukc5TjNUa2JYcmNIRTFzTVN0dlpZeVlqcG56YkF6Smh4aV9NMkNoX2J5Yw?oc=5",
-   "source": "日テレNEWS NNN",
-   "sourceUrl": "https://news.ntv.co.jp",
-   "date": "2026-11-06T07:45:00.000Z",
-   "firstSeen": "2026-11-06T15:57:52.332Z",
-   "topics": [
-    "baystars"
-   ],
-   "players": [],
-   "official": false
-  },
-  {
-   "id": "d5abd2866d54",
-   "title": "【ヤクルト】松下歩叶「少しでも近づきたい」DeNA牧らの姿に刺激 来季は三塁手の主力目指す",
-   "url": "https://www.nikkansports.com/baseball/news/202611060000805.html",
-   "source": "日刊スポーツ",
-   "sourceUrl": "",
-   "date": "2026-11-06T05:59:16.000Z",
-   "firstSeen": "2026-11-06T07:57:35.329Z",
-   "topics": [
-    "baystars"
-   ],
-   "players": [],
-   "official": false
-  },
-  {
-   "id": "e918e1a07d9e",
-   "title": "【DeNAランナーズアカデミー】3日程開催！冬のランニングを楽しもう!!",
-   "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1yNV9FNW1HWUxXOWl0bk1MdUwtQWxOV1JWWVlsRzc0d2ZINlBvajgtMG1JeTdNZlZSdXFrQW5fZWNyWFgwQUNuSFVoVWFKU1ZTbXZnbTRrend4ZWQ3ZFZlaQ?oc=5",
-   "source": "横浜DeNAベイスターズ",
-   "sourceUrl": "https://www.baystars.co.jp",
-   "date": "2026-11-06T05:57:16.000Z",
-   "firstSeen": "2026-11-06T07:57:35.329Z",
-   "topics": [
-    "baystars"
-   ],
-   "players": [],
-   "official": true
-  },
-  {
-   "id": "4e0c07250f34",
-   "title": "DeNA、野球体験イベント「BASEBALL STREET」を22日に開催！ スピードガン挑戦や限定フォトスポットも…参加無料",
-   "url": "https://www.baseballchannel.jp/npb/300465/",
-   "source": "ベースボールチャンネル",
-   "sourceUrl": "https://news.yahoo.co.jp",
-   "date": "2026-11-06T05:47:48.000Z",
-   "firstSeen": "2026-11-06T07:57:35.329Z",
-   "topics": [
-    "baystars"
-   ],
-   "players": [],
-   "official": false
-  },
-  {
-   "id": "ea314eb4e31a",
-   "title": "DeNAが牧野塁氏とコーチ契約 今季はオリックスの投手コーチを務める",
-   "url": "https://baseballking.jp/ns/711905/",
-   "source": "BASEBALL KING",
-   "sourceUrl": "",
-   "date": "2026-11-06T05:26:09.000Z",
-   "firstSeen": "2026-11-06T07:57:35.329Z",
-   "topics": [
-    "baystars"
-   ],
-   "players": [],
-   "official": false
-  },
-  {
-   "id": "93bd2b3c87f1",
-   "title": "【DeNA】「ワンダリア横浜」で今季のハイライトを特別放映 新形式のファンフェス期間限定",
-   "url": "https://www.nikkansports.com/baseball/news/202611060000648.html",
-   "source": "日刊スポーツ",
-   "sourceUrl": "https://news.infoseek.co.jp",
-   "date": "2026-11-06T05:07:43.000Z",
-   "firstSeen": "2026-11-06T07:57:35.329Z",
-   "topics": [
-    "baystars"
-   ],
-   "players": [],
-   "official": false
-  },
-  {
-   "id": "08694216379c",
-   "title": "牧野塁氏がDeNAのコーチに就任 今季限りでオリックスの投手コーチ退任",
-   "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1oWmlkOGpiRzBOU211dXdqZEVvd3VlT2o3bjhOOFZwLXo2TFcwbDM1LXBwaGVQRjYyekg4MmpsNXFCWWUtdWswOV9PQ2xtRFUySzRJM3RPYXAyaHc0M01EcUdQWFF4eXVIX0F2cFV6R1E4QjlfR3fSAYoBQVVfeXFMUG9Ha1Ezd2Z5cEdIM3FGYmlIYUpMOFhfQ3RKVUtCQ1dyTU9jV2FnQ2U1MG56YjByWXNmbEJVUFEwS1l2M0FIcWg0MTlmS3ptLV9XLTVKNXFEYi1ZZXVrYlhsSlNoNDhtajR4Z1N5N3l6b1Q2cl91YnJSM3FrMFJocUN4UndoZmR0dHpn?oc=5",
-   "source": "サンスポ",
-   "sourceUrl": "https://www.sanspo.com",
-   "date": "2026-11-06T04:24:23.000Z",
-   "firstSeen": "2026-11-06T07:57:35.329Z",
-   "topics": [
-    "baystars"
-   ],
-   "players": [],
-   "official": false
-  },
-  {
-   "id": "4ba914f46b65",
-   "title": "『B-SIDE HOLIDAYS 2026 YOKOHAMA DeNA BAYSTARS Supported by 横濱ハーバー』の会場として2026年11月16日（月）から横浜DeNAベイスターズの特別演出を実施、来館者にオリジナルステッカーもプレゼント",
-   "url": "https://news.google.com/rss/articles/CBMiREFVX3lxTE56aGhyVmJMUDRlU21SLVAxR2owTElfNmJUb0xEUVl2MmE3SWs0ejZ4aEtrSi0zd2Z6OVprby16ZHZXYW80?oc=5",
-   "source": "株式会社ディー・エヌ・エー | DeNA",
-   "sourceUrl": "https://dena.com",
-   "date": "2026-11-06T04:03:07.000Z",
-   "firstSeen": "2026-11-10T13:31:46.610Z",
-   "topics": [
-    "baystars"
-   ],
-   "players": [],
-   "official": false
-  },
-  {
-   "id": "a2ef23d2f958",
-   "title": "DeNA、牧野塁氏のコーチ就任を発表！ オリックスなど4球団でプレー…役職・背番号は後日発表",
-   "url": "https://www.baseballchannel.jp/npb/300493/",
-   "source": "ベースボールチャンネル",
-   "sourceUrl": "https://news.yahoo.co.jp",
-   "date": "2026-11-06T04:02:10.000Z",
-   "firstSeen": "2026-11-06T07:57:35.329Z",
-   "topics": [
-    "baystars"
-   ],
-   "players": [],
-   "official": false
-  },
-  {
-   "id": "6d827e86f87f",
-   "title": "DeNA、2026年シーズンの名場面を特別放映！ 没入型体験施設「ワンダリア横浜」で初の試み…16日から開催",
-   "url": "https://www.baseballchannel.jp/npb/300451/",
-   "source": "ベースボールチャンネル",
-   "sourceUrl": "https://news.yahoo.co.jp",
-   "date": "2026-11-06T03:42:39.000Z",
-   "firstSeen": "2026-11-06T07:57:35.329Z",
-   "topics": [
-    "baystars"
-   ],
-   "players": [],
-   "official": false
-  },
-  {
-   "id": "23d83946fe49",
-   "title": "DeNA、新形式のファンフェスで今季のハイライト放映 「ワンダリア横浜」で特別演出",
-   "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBkWFpjMHlFUFFkekhIUDVUR1FraVdEX3pJc3VWM09HSHdJT1lUZDR6MXVxV3NBOVprM0tDMXNlTjNIOWw4aXlrcnZ1TzJzdkpHd1gyNXAxakJUN3FUcjEwekJoby1oQ1BHNmowT21Xdkh5ZFNEaGfSAYoBQVVfeXFMUC1XVHE5ZVllOXRmUldMLXk0YTVoNzJuekM0b1JrUGhzU1BpejVYcVJpTU5DaW9pM05nNk9rcGZqa0JCZ3paRWxhQXlaUXdBd181cnVNSmNMdktLY3FEXzJNMmlXUDZIQkViNDY1bkVDVUtDLXBrQm53VnN1a0MyandwLVFXZWdZbTZ3?oc=5",
-   "source": "サンスポ",
-   "sourceUrl": "https://www.sanspo.com",
-   "date": "2026-11-06T03:31:38.000Z",
-   "firstSeen": "2026-11-06T07:57:35.329Z",
-   "topics": [
-    "baystars"
-   ],
-   "players": [],
-   "official": false
-  },
-  {
-   "id": "4f278ed14c9b",
-   "title": "『B-SIDE HOLIDAYS 2026 YOKOHAMA DeNA BAYSTARS Supported by 横濱ハーバー』選手と買い物旅参加券先着発売！",
-   "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9GSlNUUEZKRmZtRHRwLVpjMVFteTFqdnh4N2JyX1NkNDVvYVJfVTA5cjZDSjdHRnZHeG1uX21POFROZWRBUjFLd0ZqUDJKUEhVZEdlRXQwcjFfblVPR1g4dw?oc=5",
-   "source": "横浜DeNAベイスターズ",
-   "sourceUrl": "https://www.baystars.co.jp",
-   "date": "2026-11-06T03:30:11.000Z",
-   "firstSeen": "2026-11-06T07:57:35.329Z",
-   "topics": [
-    "baystars"
-   ],
-   "players": [],
-   "official": true
-  },
-  {
-   "id": "6417f95d5b03",
-   "title": "ワンダリア横浜が『B-SIDE HOLIDAYS 2026』会場に。11月16日（月）から横浜DeNAベイスターズの特別演出を実施、来館者にオリジナルステッカーもプレゼント",
-   "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5NYm03ZWRxM21ubjRFRWpCUG9KVlZOYkJZNnc5dEYyekU4eW5zaUtBampTSDNrVVZNZktUcUo4YnBocVJaNWJIdEJuNkEySGhsX04xTlNnWmo3dnpHRTBFUGYzd2dfa19oNUE?oc=5",
-   "source": "PR TIMES",
-   "sourceUrl": "https://prtimes.jp",
-   "date": "2026-11-06T03:05:44.000Z",
-   "firstSeen": "2026-11-06T07:57:35.329Z",
-   "topics": [
-    "baystars"
-   ],
-   "players": [],
-   "official": false
-  },
-  {
-   "id": "8205af3cd9c1",
-   "title": "ワンダリア横浜でDeNAベイスターズの特別企画を11月16日より開催へ",
-   "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTFB4RGxud0tWSmZRTmN2dF9PWVpkNU1OaUtZUXZHOWtfbWE2Zy1FTnlGTVN0WUNkV0dWRjMydnFDZW9LMEoxUklv?oc=5",
-   "source": "Dellows News",
-   "sourceUrl": "https://news.dellows.jp",
-   "date": "2026-11-06T03:05:44.000Z",
-   "firstSeen": "2026-11-07T15:42:25.587Z",
-   "topics": [
-    "baystars"
-   ],
-   "players": [],
-   "official": false
-  },
-  {
-   "id": "0ed60503c82a",
-   "title": "『B-SIDE HOLIDAYS 2026 YOKOHAMA DeNA BAYSTARS Supported by 横濱ハーバー』ワンダリア横浜 Supported by Umiosで特別演出！",
-   "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE54Y3YxUWxDcjZHMDdWYTFEU2pJam5tSWxLaVlRaHNnRmw5U0VKOE84blE5LVdxWXQyNmJuRU1pZjlaRFJ0dE5UYWFoZVNxVGNwc0pIaW5Wb3A2Wm5WVEZTUQ?oc=5",
-   "source": "横浜DeNAベイスターズ",
-   "sourceUrl": "https://www.baystars.co.jp",
-   "date": "2026-11-06T03:00:02.000Z",
-   "firstSeen": "2026-11-06T07:57:35.329Z",
-   "topics": [
-    "baystars"
-   ],
-   "players": [],
-   "official": true
   }
  ],
  "candidates": [
