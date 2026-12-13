@@ -1,6 +1,104 @@
 {
  "items": [
   {
+   "id": "4fa09ba871ff",
+   "title": "横浜DeNA入団のヘルナンデスは交通事故から夏に復帰（宇根夏樹） - エキスパート",
+   "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNUVdEWHowWlA4cUZTRHF4aG5Fcnk0cUlnQTJxV041dzlwbFFZUXMxMWFZUEN3WEtmQlJhekFqTllxT3BteHNCWEhkbDNsRWtVQmlGa21veWxMaTU3OURlaDBDUVFORmFUY19YYk1aNFI2OUZFS3dRS0VrN0FfV21rRTVDb3hiV09D?oc=5",
+   "source": "Yahoo!ニュース",
+   "sourceUrl": "https://news.yahoo.co.jp",
+   "date": "2026-12-13T06:01:08.000Z",
+   "firstSeen": "2026-12-13T09:08:18.414Z",
+   "topics": [
+    "baystars"
+   ],
+   "players": [],
+   "official": false
+  },
+  {
+   "id": "edbccf3abf04",
+   "title": "「この0.8％というのは見たことない」MLBアナリストも驚いたDeNA・東克樹の投球術",
+   "url": "https://www.baseballchannel.jp/npb/305860/",
+   "source": "ベースボールチャンネル",
+   "sourceUrl": "",
+   "date": "2026-12-13T02:55:00.000Z",
+   "firstSeen": "2026-12-13T09:08:18.414Z",
+   "topics": [
+    "baystars"
+   ],
+   "players": [],
+   "official": false
+  },
+  {
+   "id": "fd247a7a95fe",
+   "title": "【DeNA】前ガーディアンズのカルロス・ヘルナンデスと契約合意 最速165キロ右腕",
+   "url": "https://www.nikkansports.com/baseball/news/202612130000358.html",
+   "source": "日刊スポーツ",
+   "sourceUrl": "",
+   "date": "2026-12-13T02:39:51.000Z",
+   "firstSeen": "2026-12-13T09:08:18.414Z",
+   "topics": [
+    "baystars"
+   ],
+   "players": [],
+   "official": false
+  },
+  {
+   "id": "353070bb8a59",
+   "title": "DeNA、カルロス・ヘルナンデスの獲得を発表 193センチ、115キロの右腕…背番号「49」",
+   "url": "https://www.baseballchannel.jp/npb/305881/",
+   "source": "ベースボールチャンネル",
+   "sourceUrl": "",
+   "date": "2026-12-13T02:30:39.000Z",
+   "firstSeen": "2026-12-13T09:08:18.414Z",
+   "topics": [
+    "baystars"
+   ],
+   "players": [],
+   "official": false
+  },
+  {
+   "id": "f5c391de2805",
+   "title": "DeNA、カルロス・ヘルナンデスを獲得",
+   "url": "https://baseballking.jp/ns/715222/",
+   "source": "BASEBALL KING",
+   "sourceUrl": "",
+   "date": "2026-12-13T02:16:15.000Z",
+   "firstSeen": "2026-12-13T09:08:18.414Z",
+   "topics": [
+    "baystars"
+   ],
+   "players": [],
+   "official": false
+  },
+  {
+   "id": "70e73779ff1a",
+   "title": "入江大生選手が海老名警察署の一日警察署長に就任、交通安全を呼びかけ",
+   "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFAzaVRkaHNMM0M3bGsxNWNSYUpaNmdobVhGRWRZWHBwd3hSVXJGd0xmcFdCU2RqWFRNYWtxanA0ODNLWjl0T0F3VkptT3hVWkE4VkxKaElEcXVnV1dqSEJjUA?oc=5",
+   "source": "横浜DeNAベイスターズ",
+   "sourceUrl": "https://www.baystars.co.jp",
+   "date": "2026-12-13T02:04:15.000Z",
+   "firstSeen": "2026-12-13T09:08:18.414Z",
+   "topics": [
+    "baystars"
+   ],
+   "players": [],
+   "official": true
+  },
+  {
+   "id": "15101caaf902",
+   "title": "DeNAコーチを父に持つ二松学舎大付エースは奪三振率10.90！スライダーを武器に三振の山【高校野球界の逸材】",
+   "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTFB4RFRCWXBMYVFObDl5VWpGWnMxMFpSM052Zk90NjZkMEQxM3l4eGNWNnh1RjBINjJKTl9IT29zNTRSY1N1anNN?oc=5",
+   "source": "スポーツブル",
+   "sourceUrl": "https://sportsbull.jp",
+   "date": "2026-12-12T22:00:14.000Z",
+   "firstSeen": "2026-12-13T09:08:18.414Z",
+   "topics": [
+    "baystars"
+   ],
+   "players": [],
+   "official": false
+  },
+  {
    "id": "7529934b87c8",
    "title": "【DeNA】宮崎敏郎 野球教室でサプライズで誕生祝い「１年でも長くユニホームを着たい」",
    "url": "https://www.nikkansports.com/baseball/news/202612120001746.html",
@@ -1480,6 +1578,20 @@
    "sourceUrl": "https://news.yahoo.co.jp",
    "date": "2026-12-08T09:34:02.000Z",
    "firstSeen": "2026-12-08T13:21:08.076Z",
+   "topics": [
+    "baystars"
+   ],
+   "players": [],
+   "official": false
+  },
+  {
+   "id": "03f8e4ea5a96",
+   "title": "ＤｅＮＡの伊勢は現状維持 プロ野球・契約更改：時事ドットコム",
+   "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9wYlpiUUJCR2pFWVdvcW54UW5YaFpyQWRqcWdFYTNVUjBGS0VXemVHQno4RXJObG5XSTB6ekRKQlhST1JIdFdzR2JMemZmOE1lQmV3Y2JqZkFVcDdmYzlGUVNnWQ?oc=5",
+   "source": "時事ドットコム",
+   "sourceUrl": "https://www.jiji.com",
+   "date": "2026-12-08T09:21:00.000Z",
+   "firstSeen": "2026-12-13T09:08:18.414Z",
    "topics": [
     "baystars"
    ],
@@ -21426,118 +21538,6 @@
    "source": "スポニチ Sponichi Annex",
    "sourceUrl": "https://www.sponichi.co.jp",
    "date": "2026-11-08T01:12:00.000Z",
-   "firstSeen": "2026-11-08T06:10:17.381Z",
-   "topics": [
-    "baystars"
-   ],
-   "players": [],
-   "official": false
-  },
-  {
-   "id": "fcab0b6614e0",
-   "title": "DeNA・戸柱恭孝、FA権行使「出しに来ました」 2023年オフに4年契約…チームは日本Sで敗戦",
-   "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5TODVXcWtZWlNiQ3NUNzdlVTVLMEhIbWxvd3ZuUzY4TWpUNm9qUm5sQU52ZVI0aHB6dEdBVkdnYXlOdXZaQXNKcTZuM1F0S19leGJ1Z0ljZ0lObFAzMEtXMldXbzloNUVfcDdXUXJLMXN1bWRKTUw0?oc=5",
-   "source": "Excite エキサイト",
-   "sourceUrl": "http://www.excite.co.jp",
-   "date": "2026-11-08T01:12:00.000Z",
-   "firstSeen": "2026-11-08T06:10:17.381Z",
-   "topics": [
-    "baystars"
-   ],
-   "players": [],
-   "official": false
-  },
-  {
-   "id": "7210f05f1e5e",
-   "title": "DeNA・戸柱恭孝、FA権行使「簡単な決断ではなかった」 チーム愛との葛藤…「思いは一番強い」",
-   "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1JcllLS0MtVUU4OEoxM0hDNDJLM3gtQ0lESjNQNXFUclBIWkxNZGlnSXdJMnhrMEY1ZklEekdqUHlpX2lkZUo1Qk5ldGF4MV9jSHE1Nl9nU18?oc=5",
-   "source": "Full-Count",
-   "sourceUrl": "https://full-count.jp",
-   "date": "2026-11-08T01:08:42.000Z",
-   "firstSeen": "2026-11-08T06:10:17.381Z",
-   "topics": [
-    "baystars"
-   ],
-   "players": [],
-   "official": false
-  },
-  {
-   "id": "a6e5d6bb7392",
-   "title": "【DeNA】戸柱恭孝がFA権行使を表明「簡単な決断ではなかったですし時間がかかりました」",
-   "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5yM0l0aXdUYi1LanRQck5xVE5pNzhTYXNSZjdmeUtBWHcyUWVremY3VmJqc0JYMkN2enp2czUzWlZtcVM5b0VpWC1HOXhTSTFobk9qUFNtUkZxeEFMbUxDZFoyblZkZ252V2RXX19LRnPSAXhBVV95cUxNU1M5ZjJQX0JGMUMzN3BhUk9MWjZYR1VxaFlSTDROTUl6aGxWQ3FIcmJqZHBpbzdpYUlsSHFMUFY1cldiRkYyQWI0STM5YTEtbkZkYnBZMVROdzgwMGxIbF9sbzMtZ0RGZjV1ZWZZWHQxZjU2ZGlsd3Y?oc=5",
-   "source": "日刊スポーツ",
-   "sourceUrl": "https://www.nikkansports.com",
-   "date": "2026-11-08T01:07:00.000Z",
-   "firstSeen": "2026-11-08T06:10:17.381Z",
-   "topics": [
-    "baystars"
-   ],
-   "players": [],
-   "official": false
-  },
-  {
-   "id": "72c2ae5682ac",
-   "title": "プロ野球ＦＡ市場が１５年ぶり活況 ＤｅＮＡ・戸柱恭孝が新たに行使表明 宣言選手は２０１１年以来の２ケタ１０人に ９日申請最終日→１１日争奪戦ゴング",
-   "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxOb0prMkZpQWlxcXJRVjJjVDFUSWd3cXpuWkpDOXZMNl9kNHRzRlFiMWo3NHM4Z3k0WWlwSXZmNnBOTHhSMThnNWw2d0FyY0RuU0I5SGZCWWpDX0lMVGhwRDBNTmUySUs3NlQ4LXVJTFZITk1vMUd3R3BUT1RrdUZvWi1XcmZSWHBuSkNmRnhsdFloTzZKTUJSd0VxQnhXVlVrNkwwREhMT3BUMHZwazVVTE10b2o4OEVCNmJpN3YyZVE1MHpMU3VzMnZBXzdQZkZNcFBRRXNZR1JGUdIBigFBVV95cUxQUzVzczZJWTBuVU51Mmx2bTYybUYwUjFtaGZ1OVRUc1RWMDI1OGU5N1l4MXVjSVU5eFRnUm9BSzRnTnJLRDRkc2ZmSHNRTkdZU3NUOFBhazZCYTJTTDU2TzJfckhiMm9hc1RIcmI1czY1eHFueEkxZGtFcFBvZDQxQndZZ3RLTjN5Mnc?oc=5",
-   "source": "ｄメニューニュース",
-   "sourceUrl": "https://topics.smt.docomo.ne.jp",
-   "date": "2026-11-08T01:03:00.000Z",
-   "firstSeen": "2026-11-08T06:10:17.381Z",
-   "topics": [
-    "baystars"
-   ],
-   "players": [],
-   "official": false
-  },
-  {
-   "id": "96edc421a283",
-   "title": "ＤｅＮＡ・戸柱恭孝がＦＡ権行使を表明「簡単な決断ではなかった」 来季が４年契約最終年もオプトアウトを選択",
-   "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9vR2JyMGpqTTZsWmM5d2dnOVhhTWdTZ3FKVjV1dU9WakR6WG50eThuNE1JdWkyQ2FHNU13R1JMZWgyMnkzM3h6YjdoaTFVbTNWSVdDbl9FeFROM1Q2b29UMVZOVGRfcG5WLTZISTJRZWc0RGItal9ILQ?oc=5",
-   "source": "Excite エキサイト",
-   "sourceUrl": "http://www.excite.co.jp",
-   "date": "2026-11-08T01:01:00.000Z",
-   "firstSeen": "2026-11-08T06:10:17.381Z",
-   "topics": [
-    "baystars"
-   ],
-   "players": [],
-   "official": false
-  },
-  {
-   "id": "f2f27659bf6f",
-   "title": "ＤｅＮＡ・戸柱恭孝がＦＡ権行使を表明「簡単な決断ではなかった」 来季４年契約最終年もオプトアウトを選択",
-   "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1NZVJvNThNcVg0eENUNDFlblJJM1ZNVVlKNlFNUmpNbkxxV2ZLQ2RsZjhKNlVVMWdwZldGM0hXOE9wWjZvQnNFem1NcGFhOXM2cmhUX2xIcjhSenRmWVhtaVpR?oc=5",
-   "source": "スポーツ報知",
-   "sourceUrl": "https://hochi.news",
-   "date": "2026-11-08T01:01:00.000Z",
-   "firstSeen": "2026-11-08T06:10:17.381Z",
-   "topics": [
-    "baystars"
-   ],
-   "players": [],
-   "official": false
-  },
-  {
-   "id": "7d6493b363ec",
-   "title": "［深層レポート］横浜DeNAベイスターズ「及ばなかった守備走塁改革」（佐井陽介）",
-   "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFA4b1hFVHhDaTdydENHa2YwTkFLNXpwNDdhekgwMU15S1lzdnhqUFRQV3NpMjVBcDB3MmIzQWR0VWVMVEhtX1k5SVJxbW5WVFFoZ2VFX293?oc=5",
-   "source": "Number Web",
-   "sourceUrl": "https://number.bunshun.jp",
-   "date": "2026-11-08T00:01:00.000Z",
-   "firstSeen": "2026-11-08T06:10:17.381Z",
-   "topics": [
-    "baystars"
-   ],
-   "players": [],
-   "official": false
-  },
-  {
-   "id": "0ecaa993959f",
-   "title": "工藤監督は欠場も…巨人-DeNAのOB戦、豪華メンバー集結 “黄金時代”支えた功労者が続々",
-   "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1LZDFTTVJXSkdRanM4amI1anliYXpBdGFHWmp2MnhTV3p1MndlYUY0WVdqRUJ6eGVqR2EwWFBlWEF1ZkVHb2xjeWdRRmNJRXlTVVFoS2d6SkY?oc=5",
-   "source": "Full-Count",
-   "sourceUrl": "https://full-count.jp",
-   "date": "2026-11-07T23:55:23.000Z",
    "firstSeen": "2026-11-08T06:10:17.381Z",
    "topics": [
     "baystars"
