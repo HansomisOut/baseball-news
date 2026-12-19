@@ -1,6 +1,64 @@
 {
  "items": [
   {
+   "id": "5368121e909f",
+   "title": "DeNA、練習試合・オープン戦・青白戦の日程を発表",
+   "url": "https://baseballking.jp/ns/715723/",
+   "source": "BASEBALL KING",
+   "sourceUrl": "",
+   "date": "2026-12-18T22:50:25.000Z",
+   "firstSeen": "2026-12-19T00:35:41.421Z",
+   "topics": [
+    "baystars"
+   ],
+   "players": [],
+   "official": false
+  },
+  {
+   "id": "e1f7c2393ae3",
+   "title": "DeNAの快進撃の裏に鈴木コーチあり！？佐伯氏「忘れて欲しくないところ」",
+   "url": "https://baseballking.jp/ns/715715/",
+   "source": "BASEBALL KING",
+   "sourceUrl": "",
+   "date": "2026-12-18T22:30:00.000Z",
+   "firstSeen": "2026-12-19T00:35:41.421Z",
+   "topics": [
+    "baystars"
+   ],
+   "players": [],
+   "official": false
+  },
+  {
+   "id": "51bd1a2224f6",
+   "title": "「僕たちにとっては大きかった」DeNA・度会隆輝が感じた相川監督のもと生まれたチームの変化「定期的に相川監督が…」",
+   "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1FT1BVbWNrRkswUXFzamM3bGxaS1R4Um5UT0NrUE5QODVSbnplS19JSndsYUlKR2JOUm1WaVY2dVN4bjZUNC00MDNXNTN1ZlczVUpTNUg1ZTNsRlI1T0lGSmo2VmwwenpYT21uZ0pBMG1yZVB3SjBoVGthMA?oc=5",
+   "source": "日テレNEWS NNN",
+   "sourceUrl": "https://news.ntv.co.jp",
+   "date": "2026-12-18T22:00:00.000Z",
+   "firstSeen": "2026-12-19T00:35:41.421Z",
+   "topics": [
+    "baystars"
+   ],
+   "players": [],
+   "official": false
+  },
+  {
+   "id": "32903ea18550",
+   "title": "【高校野球】高校通算28本塁打のドラフト上位候補、帝京高・目代龍之介選手が 御宿合宿でスケールアップ誓う",
+   "url": "https://www.draft-kaigi.jp/highschool/high-draftnews/91016/",
+   "source": "ドラフト会議ホームページ",
+   "sourceUrl": "https://www.draft-kaigi.jp",
+   "date": "2026-12-18T21:53:11.000Z",
+   "firstSeen": "2026-12-19T00:35:41.421Z",
+   "topics": [
+    "draft"
+   ],
+   "players": [
+    "目代龍之介"
+   ],
+   "official": false
+  },
+  {
    "id": "789398f05a99",
    "title": "【DeNA】勝又温史が度会隆輝と“ほっこり”トーク「変わらない人がいてくれることの安心感」",
    "url": "https://www.nikkansports.com/baseball/news/202612180001945.html",
@@ -21503,62 +21561,6 @@
    "sourceUrl": "https://news.yahoo.co.jp",
    "date": "2026-11-11T22:01:01.000Z",
    "firstSeen": "2026-11-12T03:51:00.114Z",
-   "topics": [
-    "baystars"
-   ],
-   "players": [],
-   "official": false
-  },
-  {
-   "id": "5ec8b2bf87f3",
-   "title": "オリックス FA権行使のDeNA・戸柱恭孝獲りへ！ 捕手絶対数不足、通算733試合出場の経験値に注目",
-   "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPV0swNFQ2RGhRRkR3N2QtNlE1NjZjVWl5WU9ycXctaHp6Z2gzZ2hCZ1l6aU1rQTRkZGRLM093T3pxc2t4cGFYR0xGYnJoY3lZR1NEMjNjSXZOcjlGdlNzTU9UOXljMENTc2twZy05ampSX19mZ21welZLTlY1WkMyYjIzSHNTbGo1N0Zvc2dvTQ?oc=5",
-   "source": "スポニチ Sponichi Annex",
-   "sourceUrl": "https://www.sponichi.co.jp",
-   "date": "2026-11-11T22:00:02.000Z",
-   "firstSeen": "2026-11-11T22:47:12.846Z",
-   "topics": [
-    "baystars"
-   ],
-   "players": [],
-   "official": false
-  },
-  {
-   "id": "290d9d730d68",
-   "title": "DeNA・相川亮二監督、嶺井博希の復帰歓迎「ホークスでの4年間でいろんなものを見てきたと思う」",
-   "url": "https://news.google.com/rss/articles/CBMiggJBVV95cUxNT0t4bWE2U2ZlNmY1T2FPQjBUZW90TDdTcVdzWnV2ZFhfaWJjVjhYLXFFSnpoMDdzQVhSQUNnUV9IUzh0cC05N1BhS0gzUGZKblROS20yVF9JbFRwOGVQakN4Q0tva2VqOUFRR0JwX20wTTljTlBnTmp5cDdoZDI5MWtLeGVDY2pKcW9wdndjZzFXWm1CLTYyUFZ4cHBrZFFweE53NHFMeFNZS2c0Y25xTE1PNXZ3cGplNk5oUFAtLUZMdUpmMlJ3ckM2REpUZTcxa3BYRVNsRUNpVE5YNUc4ZENKSmxSUzNlb2tkd1NTaHpDUmdTMFFFNGlXZGl6eUtKZWfSAbIBQVVfeXFMTkQ2YWFvbFJQU2JrUzZNa0haMjEzaFBlek41emlMb3lBcW1Iek54bTdHR091NDNuTTlJUFBQVWR5eFN1elI5UFpERlVhVm02MDJpOERERXZLOVVvQ3d3TEhkM0JOOURvNEhDa1dJVVAtd0QwNGtabGRVVWQ1cXR4Y0lfT3JhVHVJZjNQR3NDYWtsQzV6a2VjWW1uYzlzSm9Fblk3eUdGeXpaWHhWSDRtamVxQQ?oc=5",
-   "source": "ｄメニューニュース",
-   "sourceUrl": "https://topics.smt.docomo.ne.jp",
-   "date": "2026-11-11T21:11:44.000Z",
-   "firstSeen": "2026-11-11T22:47:12.846Z",
-   "topics": [
-    "baystars"
-   ],
-   "players": [],
-   "official": false
-  },
-  {
-   "id": "c318c31520f0",
-   "title": "【DeNA】入江大生が沖縄で実戦へ！来季見据えウィンターリーグに1試合限定参加",
-   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE4taHJHQ3l1MXV5NGl2RmE2NTlQWk5Jd2pyTnA3NEJzUGJVTHpNdEFEX0ZXV29PdkxNSjJFY2R4OWZZY3JEamF5MGZja2tjTkphR2RSbzk2Y21HLW1qWWF0NE5jZVZHdGdnTDhoQy1nLUswTWdtZHVRRXlBQm1XdTA?oc=5",
-   "source": "まるスポ",
-   "sourceUrl": "https://news.yahoo.co.jp",
-   "date": "2026-11-11T21:02:27.000Z",
-   "firstSeen": "2026-11-12T03:51:00.114Z",
-   "topics": [
-    "baystars"
-   ],
-   "players": [],
-   "official": false
-  },
-  {
-   "id": "93aa7632914c",
-   "title": "DeNA、宗佑磨に4年総額8億円 FA交渉解禁日に速攻アタック！",
-   "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5UcDJ3UFU2VHFIR0RJODIzd0RIb2pfYnQwMC1VaHR6YlI3V2w3eURCNzlsZ3NOZ2ZwQk0yT2pyeUJVUVQwVmJSOFc1SUZKWUdCTHBvLXdUNHlNLTNLVVptUEJYZ3NubGhTaV9HTkNrS2k4NjRKZWfSAYoBQVVfeXFMT2FJOVJ2cFJHUlZwb3dud0t6UTktdFJyb0lRblU1TFphR2J5RmJseXk3N040T0dkdU9BV084LTlXMFMxTG0tLWVaazFxbDZ5TW1hc2pVRDF3NG9MVFJYVGxrN2QwUUluNjlpYWdRMFIyQktkVHdkUjE4ZWhjWWt3SFdOUkN0TEkwd2p3?oc=5",
-   "source": "サンスポ",
-   "sourceUrl": "https://www.sanspo.com",
-   "date": "2026-11-11T21:00:01.000Z",
-   "firstSeen": "2026-11-11T22:47:12.846Z",
    "topics": [
     "baystars"
    ],
