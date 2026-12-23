@@ -1,6 +1,36 @@
 {
  "items": [
   {
+   "id": "43c4988a160d",
+   "title": "来秋ドラフト候補の関大・百合沢飛「期待に応えたい」関西スポーツ賞表彰式で「ドラ１」誓う",
+   "url": "https://www.nikkansports.com/baseball/news/202612230001875.html",
+   "source": "日刊スポーツ",
+   "sourceUrl": "https://topics.smt.docomo.ne.jp",
+   "date": "2026-12-23T11:19:00.000Z",
+   "firstSeen": "2026-12-23T17:26:11.798Z",
+   "topics": [
+    "draft"
+   ],
+   "players": [
+    "百合澤飛"
+   ],
+   "official": false
+  },
+  {
+   "id": "1cd5ff0015d2",
+   "title": "【巨人】「松井ジャイアンツ」の初対外試合は２・16DeNAと 春季キャンプ中の対外試合発表",
+   "url": "https://www.nikkansports.com/baseball/news/202612230001461.html",
+   "source": "日刊スポーツ",
+   "sourceUrl": "",
+   "date": "2026-12-23T10:20:42.000Z",
+   "firstSeen": "2026-12-23T17:26:11.798Z",
+   "topics": [
+    "baystars"
+   ],
+   "players": [],
+   "official": false
+  },
+  {
    "id": "0ac4ae430325",
    "title": "立大が練習納め 小林隼翔主将「三冠王はずっと目指しています」史上６校目の大学４冠へ貢献誓う",
    "url": "https://www.nikkansports.com/baseball/news/202612230001400.html",
@@ -5559,6 +5589,20 @@
    "official": false
   },
   {
+   "id": "8c5a74ccaaa9",
+   "title": "【現役ドラフト】ドラ1投手3人が移籍 馬場皐輔が阪神→巨人、佐々木千隼がロッテ→DeNA、鈴木博志が中日→オリックス",
+   "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1YbTBOck1ldEJxMGc3RDJkemdUak8teGt2YjlxVlo3cGd1Q2x6M1RRTm1MeTlfYW5lVGR2dkY5b2NYLXFpRGkzeGFVeXF4MjlQeGdqTw?oc=5",
+   "source": "SPAIA",
+   "sourceUrl": "https://spaia.jp",
+   "date": "2026-12-08T08:00:00.000Z",
+   "firstSeen": "2026-12-23T17:26:11.798Z",
+   "topics": [
+    "baystars"
+   ],
+   "players": [],
+   "official": false
+  },
+  {
    "id": "12954e385b4a",
    "title": "【DeNA】伊勢大夢、現状維持1.4億円「もう１度先発に挑戦したい」今季中継ぎで52試合登板",
    "url": "https://www.nikkansports.com/baseball/news/202612080001166.html",
@@ -8409,6 +8453,20 @@
    "sourceUrl": "https://baseballking.jp",
    "date": "2026-12-02T08:00:00.000Z",
    "firstSeen": "2026-12-02T17:29:37.207Z",
+   "topics": [
+    "baystars"
+   ],
+   "players": [],
+   "official": false
+  },
+  {
+   "id": "464432c443c3",
+   "title": "阪神・梅野隆太郎が投手転向！？DeNA三浦大輔監督も登板、カンテレ大晦日特番",
+   "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE8xeXNJaW9rVk1fckhDeWh6ZFktWW1BWXc1Z1dFNnFpSXB0Y201MUpXeXlBT21GZTdnNVRmcGUyZlFSMnNuVTNJd0lWSHJGWFBTNmZneg?oc=5",
+   "source": "SPAIA",
+   "sourceUrl": "https://spaia.jp",
+   "date": "2026-12-02T08:00:00.000Z",
+   "firstSeen": "2026-12-23T17:26:11.798Z",
    "topics": [
     "baystars"
    ],
@@ -13882,6 +13940,22 @@
     "baystars"
    ],
    "players": [],
+   "official": false
+  },
+  {
+   "id": "584f33c39440",
+   "title": "仙台大・大城海翔投手インタビュー | 第57回 明治神宮野球大会 大学の部 イニング動画",
+   "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNMW0zUDdpRVMyNUxtMHdxLWNqbm5WWmZlc3laaDVGOVc4NGtZREhTb1JscHJ5MXpSaDNxM0VXQm5tZ2p4SFVmbTROakVwLVh3T21iZkZvOTMteU1nSVlUdzRUVE1tV1BndFFBcFN4LW9ORTVna2tuaEo2aUNmRk52V3VyUTE1V09ySTZTVXZIdUNobXhSSWpiMGI4UDhSUFVxcF85SHhqMVBrSG1RZ01vY0E3OWJPMUU?oc=5",
+   "source": "バーチャル高校野球",
+   "sourceUrl": "https://vk.sportsbull.jp",
+   "date": "2026-11-24T08:00:00.000Z",
+   "firstSeen": "2026-12-23T17:26:11.798Z",
+   "topics": [
+    "draft"
+   ],
+   "players": [
+    "大城海翔"
+   ],
    "official": false
   },
   {
@@ -21583,76 +21657,6 @@
    "source": "スポーツ報知",
    "sourceUrl": "https://news.yahoo.co.jp",
    "date": "2026-11-17T03:56:06.000Z",
-   "firstSeen": "2026-11-17T14:31:49.720Z",
-   "topics": [
-    "baystars"
-   ],
-   "players": [],
-   "official": false
-  },
-  {
-   "id": "b36637c52b67",
-   "title": "『B-SIDE HOLIDAYS 2026 YOKOHAMA DeNA BAYSTARS』横浜DeNAベイスターズ選手直筆サイン入りグッズをプレゼント！",
-   "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBLWTlpLU41aVlfSUtnMDRiYjUzZFlQT3JMeDJHUGZyTF82WGNaOEJWVm53RDNaLUpScjN1VmQxUXZaelkwdnB6V3ZfakVDSGhXbk9ibzFkUUZaYXBMU0dLWXB0V0s1ZjBo?oc=5",
-   "source": "TBSテレビ",
-   "sourceUrl": "https://www.tbs.co.jp",
-   "date": "2026-11-17T03:09:22.000Z",
-   "firstSeen": "2026-11-17T04:33:43.414Z",
-   "topics": [
-    "baystars"
-   ],
-   "players": [],
-   "official": false
-  },
-  {
-   "id": "c776324d6027",
-   "title": "「1ミリも何喋ってるかわからんかったけど」山川穂高、DeNA移籍の元同僚へ惜別メッセージ…豪華集合ショット公開",
-   "url": "https://www.baseballchannel.jp/npb/301896/",
-   "source": "ベースボールチャンネル",
-   "sourceUrl": "https://news.yahoo.co.jp",
-   "date": "2026-11-17T03:05:15.000Z",
-   "firstSeen": "2026-11-17T04:33:43.414Z",
-   "topics": [
-    "baystars"
-   ],
-   "players": [],
-   "official": false
-  },
-  {
-   "id": "8a4425b989e3",
-   "title": "12/5(土)マスコットクリスマスイベント＆ノベルティ配布",
-   "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFAxTk1VM2JwMXRyZ3ZnMkg2VkdrOXc2X2lhRmJTc2l2TEktM05STkJLQ3NlalBjRXNpdVI3NnlLMGd1OXZCODZHeDhoRDd3SUNkbTltYjVtZ3VucUJsYXk5ZQ?oc=5",
-   "source": "横浜DeNAベイスターズ",
-   "sourceUrl": "https://www.baystars.co.jp",
-   "date": "2026-11-17T02:57:34.000Z",
-   "firstSeen": "2026-11-17T04:33:43.414Z",
-   "topics": [
-    "baystars"
-   ],
-   "players": [],
-   "official": true
-  },
-  {
-   "id": "c9bdb512662c",
-   "title": "野球 - 青森大・小金井凌生 「絶対にプロになれない」右腕が進化、勝ち取ったDeNA4位指名",
-   "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBHRER1WW5VYkd3RUN1Yk1icDUwLURlQnUyOHMxMjBscVRqMVdaSFVwMTNvSG9vRHphSkZVMnZ4a3pnOEo2NVkwN0RxdnBGRTJZSWRV?oc=5",
-   "source": "4years",
-   "sourceUrl": "https://4years.asahi.com",
-   "date": "2026-11-16T23:23:57.000Z",
-   "firstSeen": "2026-11-17T04:33:43.414Z",
-   "topics": [
-    "baystars"
-   ],
-   "players": [],
-   "official": false
-  },
-  {
-   "id": "1bbbdf3b1ba3",
-   "title": "矢野燿大がDeNA・牧秀悟に見た“真のキャプテンシー”「チームを盛り上げる献身的な姿勢こそが牧の魅力」",
-   "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE9MYlNhcEE1WHJaNlIzajhMTC1jSnAyQmNFd2hzanFqRmVpUjJQdHZ6QWRfM1plcGFkbzJOV3ltNXhfaXlrQXg5ekdnUmRJdzk4c0RaY2RDZw?oc=5",
-   "source": "ピンズバNEWS",
-   "sourceUrl": "https://pinzuba.news",
-   "date": "2026-11-16T21:00:00.000Z",
    "firstSeen": "2026-11-17T14:31:49.720Z",
    "topics": [
     "baystars"
