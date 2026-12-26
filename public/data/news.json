@@ -1,6 +1,36 @@
 {
  "items": [
   {
+   "id": "0d4eb2d03653",
+   "title": "2027年ドラフト候補が土曜の5つのボウルゲームに登場、Dixonは88回接球1179ヤード14TD",
+   "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9ZQW1seDBtRFVSNUFlX1IwZS1MZldnOTNZWnRLUk9fbkM1MXp4ZEtuSVhtdThZNllBeG5sRU8wVmVzYjVFUWd6ZUpCX252MHM?oc=5",
+   "source": "懂球帝",
+   "sourceUrl": "https://m.dongqiudi.com",
+   "date": "2026-12-26T16:50:00.000Z",
+   "firstSeen": "2026-12-26T18:12:57.968Z",
+   "topics": [
+    "draft"
+   ],
+   "players": [],
+   "official": false
+  },
+  {
+   "id": "8ad103438405",
+   "title": "台湾・穀保家商の黄世尭、横浜高エース小林鉄三郎から決勝弾",
+   "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1UOTY1S05lekNRdG1DampGWWFWaXF1dUsyNWNzbVVXamtFMUp6ODk3cnpvc1JsYi1vM1EyLTI1OXZjdm9kdFZhUWQ3SlR5elBnS2htOWNNeDBZSUJ2Y1ZDQzRKT0dROXVMYXg5UGZKdko2dlJwZ3NXUQ?oc=5",
+   "source": "Excite エキサイト",
+   "sourceUrl": "http://www.excite.co.jp",
+   "date": "2026-12-26T11:15:00.000Z",
+   "firstSeen": "2026-12-26T18:12:57.968Z",
+   "topics": [
+    "draft"
+   ],
+   "players": [
+    "小林鉄三郎"
+   ],
+   "official": false
+  },
+  {
    "id": "8cd9485c26bb",
    "title": "【高校野球】台湾遠征の神奈川選抜 横浜のエース・小林鉄三郎が被弾 完投も０ー１惜敗",
    "url": "https://www.nikkansports.com/baseball/highschool/news/202612260001397.html",
@@ -21649,34 +21679,6 @@
    "source": "サンスポ",
    "sourceUrl": "https://www.sanspo.com",
    "date": "2026-11-18T11:12:12.000Z",
-   "firstSeen": "2026-11-18T14:07:12.431Z",
-   "topics": [
-    "baystars"
-   ],
-   "players": [],
-   "official": false
-  },
-  {
-   "id": "f3ed630caa2e",
-   "title": "【DeNA】FA権行使の戸柱恭孝「今日は来るか、迷ったんですけど…」球団イベントに登場",
-   "url": "https://www.nikkansports.com/baseball/news/202611180001860.html",
-   "source": "日刊スポーツ",
-   "sourceUrl": "https://www.nikkansports.com",
-   "date": "2026-11-18T11:01:06.000Z",
-   "firstSeen": "2026-11-18T14:07:12.431Z",
-   "topics": [
-    "baystars"
-   ],
-   "players": [],
-   "official": false
-  },
-  {
-   "id": "8b4f1618ea8d",
-   "title": "【ハヤテ】元DeNA倉本寿彦が選手兼任監督に 就任発表 24年から加入",
-   "url": "https://www.nikkansports.com/baseball/news/202611180001744.html",
-   "source": "日刊スポーツ",
-   "sourceUrl": "",
-   "date": "2026-11-18T10:15:21.000Z",
    "firstSeen": "2026-11-18T14:07:12.431Z",
    "topics": [
     "baystars"
