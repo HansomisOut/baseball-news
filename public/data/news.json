@@ -1,6 +1,80 @@
 {
  "items": [
   {
+   "id": "5b891104af96",
+   "title": "【大学野球】早大エース・高橋煌稀投手、日本一とドラフト1位指名へ「気負いすぎず結果で示す」",
+   "url": "https://www.draft-kaigi.jp/university/univ-draftnews/91121/",
+   "source": "ドラフト会議ホームページ",
+   "sourceUrl": "https://www.draft-kaigi.jp",
+   "date": "2026-12-25T22:01:52.000Z",
+   "firstSeen": "2026-12-26T00:08:05.704Z",
+   "topics": [
+    "draft"
+   ],
+   "players": [
+    "髙橋煌稀"
+   ],
+   "official": false
+  },
+  {
+   "id": "b2edd885b3bf",
+   "title": "【高校野球】来秋ドラフト1位候補・帝京高の目代龍之介選手は進路を国内外のプロに、MLB6球団が視察済み",
+   "url": "https://www.draft-kaigi.jp/highschool/high-draftnews/91120/",
+   "source": "ドラフト会議ホームページ",
+   "sourceUrl": "https://www.draft-kaigi.jp",
+   "date": "2026-12-25T22:01:03.000Z",
+   "firstSeen": "2026-12-26T00:08:05.704Z",
+   "topics": [
+    "draft"
+   ],
+   "players": [
+    "目代龍之介"
+   ],
+   "official": false
+  },
+  {
+   "id": "e732ca9fcde1",
+   "title": "【DeNA】相川監督「どういうチームが強いのか…強さの理由が必ず」他競技の常勝軍団から学ぶ",
+   "url": "https://www.nikkansports.com/baseball/news/202612250001515.html",
+   "source": "日刊スポーツ",
+   "sourceUrl": "https://topics.smt.docomo.ne.jp",
+   "date": "2026-12-25T21:11:15.000Z",
+   "firstSeen": "2026-12-26T00:08:05.704Z",
+   "topics": [
+    "baystars"
+   ],
+   "players": [],
+   "official": false
+  },
+  {
+   "id": "09d517e6c419",
+   "title": "DeNA・相川監督、強さの理由を他競技から学ぶ 昨年は大相撲の九重部屋の朝稽古を見学",
+   "url": "https://news.google.com/rss/articles/CBMiggJBVV95cUxORGN5SXV5VGZxVW9pYTR1OWxHdmc1TkJXU1BlVGxvRUo4RGpzTXNXcVJfWmRkTVYyYThZMEppWVVtMjVBb2ZKNTdWX3lDenJuUFFxZjE2cDFuWXN0Y0ptLXNfSjBoNjFyb2ozRWc0MXBqdU1jMGVrR19lV0JYczhSckdodW5YWjBhd1FwUThwT21mOTQxaU16QkVPNTFnVEE3OHZESjRWeDlPVHpnV3NDdkJJUmNsTFRYMU9xNEdHVkZKZG1icVlmdkxhNzBBeFg4RzV1aVZxY3lZcjJ2SEcwZkkxSGtmVHVHVW9HMEZUVk95NF9Pb0tWNjRua2hycmpJM0HSAbIBQVVfeXFMTk1xMjd2SGJtOERhNDZiWDVEekFudEc1bzhmUGdTM09HTjFjb0MwaDlGNXMtOWxJbmg0bmpQZUExMGxkaHV0RW9ibXo1OERLMmVhOTc0UFE2U0JqOEhUU2RWRllYZ0Z1WlhFUFEycF9UckJ6dVlZQ00zQk5odWZXTXN5anB0anpmUVZGZXBtQjY3LWJ5MnVGcWZVX05EUndKUm1nb05aYUNRaGRpSlVWT01BQQ?oc=5",
+   "source": "ｄメニューニュース",
+   "sourceUrl": "https://topics.smt.docomo.ne.jp",
+   "date": "2026-12-25T21:10:01.000Z",
+   "firstSeen": "2026-12-26T00:08:05.704Z",
+   "topics": [
+    "baystars"
+   ],
+   "players": [],
+   "official": false
+  },
+  {
+   "id": "ba205238d3b2",
+   "title": "DeNA・相川監督 他競技から常勝の極意吸収プラン「強さの理由が必ずそのチームにあると思う」",
+   "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQT3ZYeEE1N0M1OFJqZ2p3NFpmemJocjVyVVdOT0tQXzU4VWxDQ21ydHVMX2oyTHU3OUVnV0dvUmd5cnJ1X1NKS2J3amJJS2UwckZxS1I1cDFPR1BVb2RyenJmb0E0aHdXTmRuTGIzVGhIQ19NcjFzNFZiX1cxRkx5M01QTmZGZXJkSkxra0h2OA?oc=5",
+   "source": "スポニチ Sponichi Annex",
+   "sourceUrl": "https://www.sponichi.co.jp",
+   "date": "2026-12-25T20:30:00.000Z",
+   "firstSeen": "2026-12-26T00:08:05.704Z",
+   "topics": [
+    "baystars"
+   ],
+   "players": [],
+   "official": false
+  },
+  {
    "id": "a0cdc3958e72",
    "title": "富士の樹海＆新宿繁華街トレ!? ユーモア溢れるDeNA尾形崇斗…独特の“語録”を生むこだわり",
    "url": "https://full-count.jp/2026/12/25/post2064041/",
@@ -21606,78 +21680,6 @@
    "sourceUrl": "https://news.yahoo.co.jp",
    "date": "2026-11-18T08:00:00.000Z",
    "firstSeen": "2026-11-27T12:34:19.465Z",
-   "topics": [
-    "baystars"
-   ],
-   "players": [],
-   "official": false
-  },
-  {
-   "id": "a6dcd5b70914",
-   "title": "【球界ここだけの話（4328）】「亮二さん」と慕われる相川監督の人柄 自分らしさ貫きDeNA導いた就任1年目（写真・画像 2/3）",
-   "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOVlBRaTBGOENwd3hVTEctQ0Q2ZU1VRDFlNGx3cVRRZ01KenRXWHUyTm9sUDg4SGFJbXpmVk5xb1FsdEZJQXlaLXFtb1V2cURtZnQ3SDRMWFh2RVd2azVyQVR4OVRYek51VTM3emh1SmV1Z2N3T19HN0I0d3NQY2pWM09IN1AwWF9RaGd6TFZqUTlzeGNUaldPb0JQM3FYVUhKY2dVUld3S0JGeHBVcW04TnJBdk1ZeGRPUTVBVTZLS3Q0SWUw?oc=5",
-   "source": "サンスポ",
-   "sourceUrl": "https://www.sanspo.com",
-   "date": "2026-11-18T08:00:00.000Z",
-   "firstSeen": "2026-12-05T10:50:15.725Z",
-   "topics": [
-    "baystars"
-   ],
-   "players": [],
-   "official": false
-  },
-  {
-   "id": "c605c09b657c",
-   "title": "ハヤテ新監督に元DeNA・倉本寿彦が就任 選手兼任（写真・画像 1/1）",
-   "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNQnotWUVQdUVRbUhrSThPWmhmeFFpeTcxR1QyWkkwUUVUNDlna1k5bjl3LUpockZhUzh3LTE3VG44RnU4b25LTElaOVI0X0xJalJTMmtkLWZGOGpXakNJckRrS0xoTlhnNy1TNkhJN0F5ZUpnaEU3bzhYdkxuRHFncTR1OVpUSTNKcGR3LXd0c1FIcGZVM0hMNFNEeXFwamVaTFE?oc=5",
-   "source": "サンスポ",
-   "sourceUrl": "https://www.sanspo.com",
-   "date": "2026-11-18T08:00:00.000Z",
-   "firstSeen": "2026-11-29T02:10:23.860Z",
-   "topics": [
-    "baystars"
-   ],
-   "players": [],
-   "official": false
-  },
-  {
-   "id": "55af68b3975b",
-   "title": "【DeNA】5選手との育成契約を発表 益子京右＆東妻純平ら捕手3人（2026年11月17日掲載）",
-   "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1rblFFcDB4WENUb2pwMU5UbDZyUmJ2OU1oQk80dkdQTHNYZ25KcG1kWWYyMzZtQ2VSUURrN2poMW5KU09sVVk0a3RuVXFLUUdIaHByUG54WjJ4U3lGdzdXaTV6aVNycEhXNnRGLWpBMWFkS0M0OG81RHBVTQ?oc=5",
-   "source": "日テレNEWS NNN",
-   "sourceUrl": "https://news.ntv.co.jp",
-   "date": "2026-11-18T07:12:00.000Z",
-   "firstSeen": "2026-11-18T14:07:12.431Z",
-   "topics": [
-    "baystars"
-   ],
-   "players": [],
-   "official": false
-  },
-  {
-   "id": "a5459b42d440",
-   "title": "横浜の最速150キロ左腕・小林鉄三郎は伸びしろたっぷり！無駄な力が入らないキレキレのフォーム【明治神宮大会注目選手】",
-   "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE9RRlRDZ09RS1NNdkhwclpxR0RFSGdEZDlLX0NObkVvR1A5UlhIa250UklTeTc0R1FmeFpOTTFFbFN5X1NHY0xv?oc=5",
-   "source": "スポーツブル",
-   "sourceUrl": "https://sportsbull.jp",
-   "date": "2026-11-18T06:50:47.000Z",
-   "firstSeen": "2026-11-18T14:07:12.431Z",
-   "topics": [
-    "draft"
-   ],
-   "players": [
-    "小林鉄三郎"
-   ],
-   "official": false
-  },
-  {
-   "id": "e7fa2af4c63c",
-   "title": "2024年から在籍の元DeNA・倉本寿彦、ハヤテベンチャーズ静岡の選手兼任監督に就任",
-   "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNdElmem1KRHVUQ1ZHY2hpSkc4MDlFZkR5aXBTVzRLa0s5NnB5UkxKRFRkVFpOMEpGLVRLbmZzMnBmdjJDamgzaUFfcXNfVDF4X0EyZDdqc1d0dy1QejJENGRtTVhqajNQQ3Z0dEFxLU03TGp0ZHg4cGphdEJSNG0zUWpR0gGHAUFVX3lxTE1zV2lQQlphWnUtek8wUlZsSUtIYVZkODJlSlJoVGVyV3JOTldPdER6LVJtNDljbmkxSWhrb1BHaGFMMUVQa1pSR0FuTzNCVUxSZUhiaXg2TkZaaDhBVWk3bEk1S003SXgxZTNCaGdGcS0zZXhVVEVXN01XMVhobXAtUTIxMjRNZw?oc=5",
-   "source": "ｄメニューニュース",
-   "sourceUrl": "https://topics.smt.docomo.ne.jp",
-   "date": "2026-11-18T05:29:00.000Z",
-   "firstSeen": "2026-11-18T14:07:12.431Z",
    "topics": [
     "baystars"
    ],
