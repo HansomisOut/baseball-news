@@ -1,6 +1,34 @@
 {
  "items": [
   {
+   "id": "7b13681b294e",
+   "title": "新セ界の主役に！？ DeNA、2027年「初代DH」候補6人",
+   "url": "https://www.baseballchannel.jp/npb/308006/",
+   "source": "ベースボールチャンネル",
+   "sourceUrl": "",
+   "date": "2026-12-27T01:30:47.000Z",
+   "firstSeen": "2026-12-27T01:36:41.594Z",
+   "topics": [
+    "baystars"
+   ],
+   "players": [],
+   "official": false
+  },
+  {
+   "id": "a6af1e68f756",
+   "title": "【大学野球】慶大・丸田湊斗選手が台湾遠征で「完全なるMVP」と堀井監督が称賛、来年ドラフト候補の1番センター",
+   "url": "https://www.draft-kaigi.jp/university/univ-draftnews/91129/",
+   "source": "ドラフト会議ホームページ",
+   "sourceUrl": "https://www.draft-kaigi.jp",
+   "date": "2026-12-26T22:01:02.000Z",
+   "firstSeen": "2026-12-27T01:36:41.594Z",
+   "topics": [
+    "draft"
+   ],
+   "players": [],
+   "official": false
+  },
+  {
    "id": "71766799bc5e",
    "title": "【大学野球】立大・小林隼翔選手、ドラフトイヤーで「打撃を一から見直す」",
    "url": "https://www.draft-kaigi.jp/university/univ-draftnews/91126/",
@@ -47,6 +75,34 @@
    "official": false
   },
   {
+   "id": "1c776c1fae78",
+   "title": "【記事全文】DeNA・村田2軍監督の三男・瑛梧 父と同じ背番25で出場 4番・三塁＆会心“セーブ”で勝利に貢献",
+   "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQcDVCcllKd3hCa2o5U0xSTWR0TklIbDQwUXEtSkx4SFJuTG93S0NHTzVlcjhldkhybHU0S3NSYWVFYnVRRXFLWVFldWhQWG80QmxXZUpLM19rWTVkRVQ5VmRDOUd0bEt1NFh4VUs3X1p2bk40dDZWMmU1VS1rQW9FQVpQLWZVRkxPckd3M21YUUViT2dL?oc=5",
+   "source": "スポニチ Sponichi Annex",
+   "sourceUrl": "https://www.sponichi.co.jp",
+   "date": "2026-12-26T20:30:00.000Z",
+   "firstSeen": "2026-12-27T01:36:41.594Z",
+   "topics": [
+    "baystars"
+   ],
+   "players": [],
+   "official": false
+  },
+  {
+   "id": "6e0ac0e547bc",
+   "title": "「彼の人生にとって…」DeNA村田修一2軍監督、三男の勇姿に感慨 (2026年12月27日掲載)",
+   "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9JdzQydExRYXNvUUk2MXdtbzFEWUlabExFVGRQVFV1Wms0ckZsV0Zmamc3dmZFLWsyVFJvS2tsUHNMdEQzbFFLaDg5WWF1eWFWSjFRQmMweFNCX0xpeHc?oc=5",
+   "source": "ライブドアニュース",
+   "sourceUrl": "https://news.livedoor.com",
+   "date": "2026-12-26T20:30:00.000Z",
+   "firstSeen": "2026-12-27T01:36:41.594Z",
+   "topics": [
+    "baystars"
+   ],
+   "players": [],
+   "official": false
+  },
+  {
    "id": "f6111e145fbb",
    "title": "【DeNA】東克樹がドラ１左腕に背中で「エース哲学」授ける 投手王国構築の旗頭へ",
    "url": "https://www.nikkansports.com/baseball/news/202612260001444.html",
@@ -70,6 +126,20 @@
    "firstSeen": "2026-12-26T18:12:57.968Z",
    "topics": [
     "draft"
+   ],
+   "players": [],
+   "official": false
+  },
+  {
+   "id": "8987d9d13057",
+   "title": "＜画像7 / 11＞横浜DeNAベイスターズの18年度新人選手に注目",
+   "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBWR25rRjdscDc0Q2Zqbl9JOWtLNHN2U3AtMWZBVHBiT093R3ZKUkpRaEk4MUgwMFR3VW4tT0dWTjJ0ZE5rSE1yVGNxUkVVVmtHeW9mbXV3TE1zS1BjOGR3RUZ2Q29yb2hhVEg2SHFMek8tQUxnaXRoNnRHcw?oc=5",
+   "source": "ウォーカープラス",
+   "sourceUrl": "https://www.walkerplus.com",
+   "date": "2026-12-26T14:29:11.000Z",
+   "firstSeen": "2026-12-27T01:36:41.594Z",
+   "topics": [
+    "baystars"
    ],
    "players": [],
    "official": false
@@ -410,6 +480,20 @@
    "players": [
     "川本晴大"
    ],
+   "official": false
+  },
+  {
+   "id": "d6fd6fe2d510",
+   "title": "年俸が働きに見合っていたか検証してみた 〜横浜DeNAベイスターズ編〜【2026年版】",
+   "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1XODhHY1M3SFRjWjRSSUI2VWE4MENHVmtyYnJfTkFFSmdLdC1fOEZjbUxRUzBMamIzMGdnWWhQRE1VaFdENm9oMnZpRVVSaUlqWTFxdURLUEJaSGhFSWRVM19kY19XVG5hemlmUU5BbGsxcHM?oc=5",
+   "source": "スポーツナビ",
+   "sourceUrl": "https://sports.yahoo.co.jp",
+   "date": "2026-12-24T09:35:00.000Z",
+   "firstSeen": "2026-12-27T01:36:41.594Z",
+   "topics": [
+    "baystars"
+   ],
+   "players": [],
    "official": false
   },
   {
@@ -21600,90 +21684,6 @@
    "sourceUrl": "https://news.ntv.co.jp",
    "date": "2026-11-18T21:32:00.000Z",
    "firstSeen": "2026-11-18T22:01:44.953Z",
-   "topics": [
-    "baystars"
-   ],
-   "players": [],
-   "official": false
-  },
-  {
-   "id": "3f98948cab20",
-   "title": "海外ＦＡ権行使のＤｅＮＡ・戸柱が苦笑い 「来るか迷った」ＤｅＮＡユニホームでトークイベ登場",
-   "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE5nX3dGYU5mMTNoVEJTYjRYczF3TDBQeHpscGFTaFRqNV9lMEVONUtuNk1kSE5HTXlnS1IwSTY3T0tyOUNadFRR?oc=5",
-   "source": "スポーツブル",
-   "sourceUrl": "https://sportsbull.jp",
-   "date": "2026-11-18T20:00:00.000Z",
-   "firstSeen": "2026-11-19T03:35:05.837Z",
-   "topics": [
-    "baystars"
-   ],
-   "players": [],
-   "official": false
-  },
-  {
-   "id": "72de298bec3d",
-   "title": "【オリックス】DeNA戦力外の藤浪晋太郎を獲得へ 森友哉と甲子園春夏連覇バッテリー再結成も",
-   "url": "https://www.nikkansports.com/baseball/news/202611180001740.html",
-   "source": "日刊スポーツ",
-   "sourceUrl": "",
-   "date": "2026-11-18T19:00:00.000Z",
-   "firstSeen": "2026-11-18T22:01:44.953Z",
-   "topics": [
-    "baystars"
-   ],
-   "players": [],
-   "official": false
-  },
-  {
-   "id": "2067739d1fb0",
-   "title": "ベイスターズジュニア 磯子区から２人が選出 安濟さん、村田さん",
-   "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE8tcURnNzFuem92UWM3dVRPd0NWVW1SNmpucUZtbE1VbmRXRTdBcENOcHZQOEl6SVIxREZUbXNvSEZ6VHdYSHZEb2ZWalBmM05kZzdVZDZMZS1YU1Nva01MSm5aeWg?oc=5",
-   "source": "タウンニュース",
-   "sourceUrl": "https://www.townnews.co.jp",
-   "date": "2026-11-18T15:00:00.000Z",
-   "firstSeen": "2026-11-18T22:01:44.953Z",
-   "topics": [
-    "baystars"
-   ],
-   "players": [],
-   "official": false
-  },
-  {
-   "id": "e33f56a2c854",
-   "title": "下永谷小６年 三澤さん ベイスターズJr.に選出 応募９９５人の難関突破",
-   "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE05b2xWV1Y1Q0M2TG1BNVZBWFBrZE5Hc3hTZy1yejJFUWpta0RSOWNlRVozWENua1VSR29JdFJ5Wl9WYWZUbFMxNE9RN01fdkM4N05rNi1kQkI3bTUwZFJNZThEZ2s?oc=5",
-   "source": "タウンニュース",
-   "sourceUrl": "https://www.townnews.co.jp",
-   "date": "2026-11-18T15:00:00.000Z",
-   "firstSeen": "2026-11-18T22:01:44.953Z",
-   "topics": [
-    "baystars"
-   ],
-   "players": [],
-   "official": false
-  },
-  {
-   "id": "0b949b464dc2",
-   "title": "横浜DeNAベイスターズ育成契約を結んだ選手発表/26歳/ラジオリスナー(スカロケ社員)/介護士｜ひょろ長亭肉マヨ",
-   "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1mRUVnaV9BcGxJUExDdVJIR3JPNFpweFlfX3REU1E2c21mR3ZnUzNHYVRuVVlDTFU3Y2k2cGRCQWg2M3VJOWhpLUlaNmZTZzNJaF9ha0p2VXpXcTA?oc=5",
-   "source": "note",
-   "sourceUrl": "https://note.com",
-   "date": "2026-11-18T13:21:16.000Z",
-   "firstSeen": "2026-11-18T14:07:12.431Z",
-   "topics": [
-    "baystars"
-   ],
-   "players": [],
-   "official": false
-  },
-  {
-   "id": "1abcddfa9952",
-   "title": "元千葉ロッテ菊地吏玖DeNAが獲得を発表！/26歳/ラジオリスナー(スカロケ社員)/介護士｜ひょろ長亭肉マヨ",
-   "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9xdWQ5TXBCM3M2aEdEN21sREhfMV84ekJYOXhsVTdvS0VzS0RBSDg1S1NhbjgybWkzaC1RR3htOEJTRmdBRzdIYW90NWo4cDNXSGVXcWhha0RBN3c?oc=5",
-   "source": "note",
-   "sourceUrl": "https://note.com",
-   "date": "2026-11-18T13:13:13.000Z",
-   "firstSeen": "2026-11-18T14:07:12.431Z",
    "topics": [
     "baystars"
    ],
